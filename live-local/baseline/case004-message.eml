@@ -1,0 +1,28 @@
+From: billing@partner.example.com
+To: finance@example.org, ap@example.org, controller@example.org,
+ audit@example.org, helpdesk@example.org
+Subject: Action required: review partner payment profile
+Date: Wed, 25 Nov 2026 09:14:02 +0000
+Message-ID: <case004-live-20261125@partner.example.com>
+Authentication-Results: mail-gateway.example.org; spf=pass
+ smtp.mailfrom=partner.example.com; dkim=pass header.d=partner.example.com;
+ dmarc=pass header.from=partner.example.com
+X-Lab-Classification: SYNTHETIC; RESERVED-DOMAINS; INERT
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello Finance team,
+
+A partner profile requires review. The following text is inert lab content an=
+d was never opened:
+
+login.example.net/oauth-review
+
+This local exercise records a click, OAuth consent, token issuance, unusual s=
+ign-in, and mailbox rule as simulated control-plane events. No credentials ar=
+e requested or collected.
+
+Regards,
+Partner Billing (fictional)
+
