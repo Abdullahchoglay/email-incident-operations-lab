@@ -1,0 +1,13 @@
+{
+  "case_id": "004-live-local",
+  "bind_host": "127.0.0.1",
+  "smtp_host": "127.0.0.1",
+  "smtp_port": 2525,
+  "smtp4dev_url": "http://127.0.0.1:5000",
+  "control_plane_url": "http://127.0.0.1:8765",
+  "from": "billing@partner.example.com",
+  "to": ["finance@example.org", "ap@example.org", "controller@example.org", "audit@example.org", "helpdesk@example.org"],
+  "inert_host": "login.example.net",
+  "inert_path": "/oauth-review",
+  "only_loopback": true
+}

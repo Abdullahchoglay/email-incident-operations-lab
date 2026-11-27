@@ -1,0 +1,19 @@
+{
+  "case_id": "004-live-local",
+  "generated_utc": "2026-11-25T16:23:04Z",
+  "observed": [
+    "local SMTP acceptance",
+    "raw EML",
+    "loopback HTTP events",
+    "benign process exit code"
+  ],
+  "simulated": [
+    "click",
+    "OAuth consent",
+    "token abuse",
+    "high-risk sign-in",
+    "mailbox read",
+    "forwarding rule"
+  ],
+  "token_id": "tok-6cd5c3a781d9"
+}

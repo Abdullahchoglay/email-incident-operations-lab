@@ -1,0 +1,11 @@
+# Role skills matrix
+
+| Role | Skill demonstrated | Evidence | Screenshot | Local tool | Production analogue | Limitation |
+|---|---|---|---|---|---|---|
+| SOC analyst | Header/authentication review, verdict, confidence, containment | `cases/*/investigation.md` | `screenshots/portfolio/evidence-correlation.png` | Synthetic evidence + response verifier | Defender/Workspace investigation | No production tenant |
+| NOC analyst | Alert ownership, priority, SLA, escalation, recovery | `live-local/runs/operations/alert-queue.json` | `live-local/screenshots/operations/02-noc-alert-queue.png` | Python operations runner | Service desk/NOC alert queue | Single local workstation |
+| Application administrator | OAuth scope review and configuration drift | `live-local/runs/operations/change-records.json` | `live-local/screenshots/operations/06-oauth-inventory.png` | Keycloak comparison + local config baseline | Entra/OIDC app registration | Fixture identity only |
+| Systems administrator | Endpoint triage, process correlation, containment state | Case 004 `endpoint.log` and after-state | `live-local/screenshots/operations/08-endpoint-evidence.png` | Sysmon/Wazuh mapping + offline replay | Defender/Velociraptor endpoint response | No host isolation or malware |
+| Infrastructure administrator | SMTP/DNS dependency, route failure, certificate warning | `live-local/runs/operations/events.jsonl` | `live-local/screenshots/operations/09-dns-infrastructure.png` | smtp4dev, Mailpit, TCP probes | Exchange/DNS/load-balancer/platform ops | Synthetic network and certificate fixtures |
+| Incident lead | Change approval, rollback, evidence integrity | `change-records.json`, `rollback-records.json` | `live-local/screenshots/operations/12-rollback.png` | PowerShell/Python responders | SOAR/change-management workflow | No external ticketing system |
+| Virtualization / infrastructure operator | VM lifecycle, private network validation, owner-assisted guest observation, safe restoration | `live-local/runs/vm-lab/` and `guest-session-AD-DC01.json` | `15-vm-topology.png`, `16-vm-lifecycle.png`, `17-vm-network-safety.png`, `18-vm-guest-session.png` | VirtualBox, AD-DC01, Wazuh-Primary | Hyper-V/VMware private lab | No guest configuration or production network |

@@ -1,0 +1,23 @@
+case_id,timestamp_utc,source,event_type,user,host,indicator,outcome,evidence_state,notes
+001,2026-11-18T08:41:57Z,mail_gateway,accept,analyst@example.org,mx.example.org,case001-1042@vendor.example.com,spf+dkim+dmarc_pass,observed,Attachment count 0
+001,2026-11-18T08:42:05Z,mail_gateway,deliver,analyst@example.org,mailbox,case001-1042@vendor.example.com,delivered,observed,Inbox delivery
+001,2026-11-18T08:42:19Z,dns,scanner_query,none,mail-scan-01.example.org,billing.example.com,192.0.2.90,observed,Automated URL scan not workstation activity
+001,2026-11-18T08:43:02Z,reporter,reported,analyst@example.org,none,case001-1042@vendor.example.com,suspicious_invoice,observed,User reported unexpected invoice
+002,2026-11-19T13:05:41Z,mail_gateway,receive,analyst@example.org,mx.example.org,case002-771@paypa1.example.net,spf_fail+dmarc_fail,observed,DKIM none
+002,2026-11-19T13:05:42Z,mail_gateway,quarantine,analyst@example.org,quarantine,case002-771@paypa1.example.net,quarantined,observed,Brand impersonation policy
+002,2026-11-19T13:06:00Z,reporter,reported,analyst@example.org,quarantine,case002-771@paypa1.example.net,preview_only,observed,No release or delivery event present
+003,2026-11-20T09:14:02Z,mail_gateway,deliver,analyst@example.org,mailbox,case003-442@mailer.example.net,dmarc_fail,observed,SPF and DKIM pass for non-aligned domain
+003,2026-11-20T09:16:48Z,dns,workstation_query,analyst@example.org,ws-014.example.org,login.example.org,198.51.100.101,observed,Matches inert URL host
+003,2026-11-20T09:16:51Z,endpoint,blocked_navigation,analyst@example.org,ws-014.example.org,login.example.org,blocked,observed,Browser navigation
+003,2026-11-20T09:16:52Z,endpoint,download,analyst@example.org,ws-014.example.org,login.example.org,0,observed,No download recorded
+003,2026-11-20T09:16:53Z,endpoint,form_post,analyst@example.org,ws-014.example.org,login.example.org,0,observed,No form POST recorded
+003,2026-11-20T09:25:00Z,identity,sign_in_search,analyst@example.org,idp.example.org,analyst@example.org,no_match,observed,No matching sign-in or token event
+003,2026-11-20T09:17:00Z,reporter,reported,analyst@example.org,ws-014.example.org,case003-442@mailer.example.net,user_clicked,observed,Reporter says link was clicked
+004,2026-11-21T10:02:11Z,mail_gateway,deliver,finance@example.org,mx.example.org,PO-4381-REVIEW,5_recipients,observed,SPF DKIM DMARC pass; clustered message family
+004,2026-11-21T10:15:04Z,endpoint,blocked_navigation,finance@example.org,finance-ws-022.example.org,docs.example.net,blocked,observed,User clicked inert document host
+004,2026-11-21T10:15:29Z,identity,oauth_consent,finance@example.org,idp.example.org,app-004,success,observed,Mail.Read and offline_access granted
+004,2026-11-21T10:15:31Z,identity,token_issuance,finance@example.org,idp.example.org,app-004,access+refresh,observed,Token issued after consent
+004,2026-11-21T10:16:02Z,identity,sign_in_success,finance@example.org,idp.example.org,198.51.100.44,high_risk,observed,Unknown device
+004,2026-11-21T10:16:21Z,mailbox_audit,forwarding_rule_created,finance@example.org,mailbox,archive-relay.example.net,enabled,observed,External forwarding persistence
+004,2026-11-21T10:17:10Z,mailbox_audit,mailbox_access,finance@example.org,mailbox,app-004,read_12,observed,Application accessed Inbox
+004,2026-11-21T10:24:00Z,response,containment_simulation,finance@example.org,finance-ws-022.example.org,case004,verified,observed,All eight synthetic assertions passed

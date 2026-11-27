@@ -1,0 +1,12 @@
+{
+  "tool": "Velociraptor-style offline artifact replay",
+  "artifact": "Generic.Client.Info + process/network evidence projection",
+  "events_scanned": 9,
+  "endpoint_events": 2,
+  "benign_process_events": 1,
+  "network_events": 0,
+  "malware_execution_observed": false,
+  "source_sha256": "8fc1880456a3807b08bc19f7a3d7f3d072d7475ae1451c92b3c76a1f89b0284f",
+  "classification": "OBSERVED_LOCAL_ACTION",
+  "safety": "offline replay; no elevated binary execution; no endpoint service installation"
+}

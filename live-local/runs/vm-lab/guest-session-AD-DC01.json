@@ -1,0 +1,12 @@
+﻿{
+    "captured_utc":  "2026-11-27T13:53:11.9413029Z",
+    "vm_name":  "AD-DC01",
+    "vm_state_observed":  "running",
+    "internal_network_observed":  true,
+    "screenshot":  "guest-session-AD-DC01.png",
+    "sha256":  "e0b28e13054898e052c3455ca2b3d869522728835846c9c53d176cc305ca6be0",
+    "evidence_state":  "OBSERVED_LOCAL_ACTION",
+    "operator_note":  "Desktop was unlocked manually by the operator. No password was captured or written to lab artifacts.",
+    "guest_control":  "NOT_READY_DURING_CAPTURE",
+    "limitation":  "No guest configuration change or account creation was performed through the host."
+}

@@ -1,0 +1,9 @@
+{
+  "observed_utc": "2026-11-25T16:23:04Z",
+  "message_id": "<case004-live-20261125@partner.example.com>",
+  "smtp_host": "127.0.0.1",
+  "smtp_port": 2525,
+  "recipient_count": 5,
+  "delivery": "accepted_by_local_smtp4dev",
+  "classification": "OBSERVED_LOCAL_ACTION"
+}

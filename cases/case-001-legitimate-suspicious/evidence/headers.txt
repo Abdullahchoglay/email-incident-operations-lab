@@ -1,0 +1,15 @@
+SYNTHETIC ARTIFACT — CASE 001 — DO NOT SEND OR OPEN
+Message-ID: <case001-1042@vendor.example.com>
+Date: Tue, 18 Nov 2026 08:41:56 +0000
+From: "Vendor Billing" <billing@vendor.example.com>
+To: analyst@example.org
+Subject: Invoice INV-1042 available
+Reply-To: billing@vendor.example.com
+Return-Path: <bounce@vendor.example.com>
+Received: from relay.vendor.example.com (192.0.2.44) by mx.example.org with ESMTPS;
+        Tue, 18 Nov 2026 08:41:57 +0000
+Authentication-Results: mx.example.org;
+        spf=pass smtp.mailfrom=vendor.example.com;
+        dkim=pass header.d=vendor.example.com header.s=mail2026;
+        dmarc=pass header.from=vendor.example.com
+X-Synthetic-URL: hxxps://billing.example[.]com/invoice/INV-1042

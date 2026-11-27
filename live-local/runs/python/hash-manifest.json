@@ -1,0 +1,27 @@
+[
+  {
+    "file": "before-state.json",
+    "sha256": "cfd628ef32cfbfeb60cda84f76426cba104ffa589edcb7feca3b93b2e3c75078",
+    "size_bytes": 1386
+  },
+  {
+    "file": "case004-message.eml",
+    "sha256": "98ecd66c6415d6b43056b1083f4ed14e68809b860cb9fd197397824bb7e983d0",
+    "size_bytes": 1007
+  },
+  {
+    "file": "events.jsonl",
+    "sha256": "bd410aabc9085dc4c5de6222a0b1080ba82682e4413417e48d51ca6bfbfd7385",
+    "size_bytes": 2198
+  },
+  {
+    "file": "run-metadata.json",
+    "sha256": "d0ff239f5c07172462ed26e4e491c225c4c5ed79fb5e31dbb20b080cb96c1929",
+    "size_bytes": 396
+  },
+  {
+    "file": "smtp-delivery-observed.json",
+    "sha256": "426275f9e348fc05dfc43f694098984e90cd8b7a9fd0be534297966c82d68b92",
+    "size_bytes": 279
+  }
+]

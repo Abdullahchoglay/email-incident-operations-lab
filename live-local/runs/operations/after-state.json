@@ -1,0 +1,46 @@
+{
+  "events": 14,
+  "observed_utc": "2026-11-27T12:54:41Z",
+  "run_id": "ops-20261127T125436Z",
+  "safety": "loopback-only; simulated faults are labelled",
+  "scenario_count": 8,
+  "services": {
+    "control_plane": {
+      "http_status": 200,
+      "latency_ms": 6,
+      "observed_utc": "2026-11-27T12:54:41Z",
+      "response": {
+        "bind": "127.0.0.1",
+        "ok": true,
+        "port": 8765,
+        "safety": "loopback-only"
+      },
+      "status": "healthy",
+      "url": "http://127.0.0.1:8765/health"
+    },
+    "smtp4dev": {
+      "http_status": 200,
+      "latency_ms": 31,
+      "observed_utc": "2026-11-27T12:54:41Z",
+      "response": {
+        "currentPage": 1,
+        "firstRowOnPage": 1,
+        "lastRowOnPage": 0,
+        "pageCount": 0,
+        "pageSize": 1,
+        "results": [],
+        "rowCount": 0
+      },
+      "status": "healthy",
+      "url": "http://127.0.0.1:5000/api/Messages?pageSize=1"
+    }
+  },
+  "smtp_inventory": {
+    "evidence_state": "OBSERVED_LOCAL_ACTION",
+    "http_status": 200,
+    "items": [],
+    "message_count": 0,
+    "observed_utc": "2026-11-27T12:54:41Z",
+    "status": "healthy"
+  }
+}

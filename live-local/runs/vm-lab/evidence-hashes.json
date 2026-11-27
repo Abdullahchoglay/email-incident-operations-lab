@@ -1,0 +1,47 @@
+[
+  {
+    "file": "after-state.json",
+    "sha256": "1afdf7b9a733c5bd06634cd03b3915ab17eea57b3d730c80f8765b9d53cfd617",
+    "size_bytes": 12051
+  },
+  {
+    "file": "before-state.json",
+    "sha256": "fb039ce82c8970c57fcbba2374b347024de0d2f05cb4016c7a1ff865e8926f88",
+    "size_bytes": 12148
+  },
+  {
+    "file": "commands.json",
+    "sha256": "b5f13bb7bdd1f442ad7761b225d95fcde199bc4a943719a2e344f4eef4b016dc",
+    "size_bytes": 2510
+  },
+  {
+    "file": "events.jsonl",
+    "sha256": "a1415f601bebe19eb72b37142feba51a96c2f57013901fbc2a9d15e52ffa6078",
+    "size_bytes": 1730
+  },
+  {
+    "file": "guest-session-AD-DC01.json",
+    "sha256": "8161d8e25f9ff34923c4e30f6064a325da619f7327c67af435ca2935b44e6072",
+    "size_bytes": 634
+  },
+  {
+    "file": "guest-session-AD-DC01.png",
+    "sha256": "e0b28e13054898e052c3455ca2b3d869522728835846c9c53d176cc305ca6be0",
+    "size_bytes": 460327
+  },
+  {
+    "file": "operator-transcript.txt",
+    "sha256": "bf778def004f45a8af41484b0dc2d3dedfa061ba9d6078e5574e656ced314c4a",
+    "size_bytes": 614
+  },
+  {
+    "file": "running-state.json",
+    "sha256": "ef8e65d2decd111466236fb65d2f5cb74328293567a301f4130c65fe906239e2",
+    "size_bytes": 14078
+  },
+  {
+    "file": "verification-report.json",
+    "sha256": "2189365d67168e931a89b900b6dbef86370fc3acae4a18623f6ace47075ee0d1",
+    "size_bytes": 310
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "case_id": "004",
+  "mode": "SIMULATE",
+  "generated_at_utc": "2026-11-21T10:24:00Z",
+  "safety_note": "Synthetic state only; no external API or system mutation occurred.",
+  "actions": [
+    {
+      "timestamp_utc": "2026-11-21T10:24:00Z",
+      "control": "MAIL",
+      "action": "Purge clustered message family",
+      "result": "completed",
+      "evidence": "5 synthetic recipients; cluster PO-4381-REVIEW",
+      "mode": "SIMULATE"
+    },
+    {
+      "timestamp_utc": "2026-11-21T10:24:00Z",
+      "control": "IDENTITY",
+      "action": "Block sign-in and revoke sessions/tokens",
+      "result": "completed",
+      "evidence": "finance@example.org; active_sessions=0; refresh_tokens=0",
+      "mode": "SIMULATE"
+    },
+    {
+      "timestamp_utc": "2026-11-21T10:24:00Z",
+      "control": "IDENTITY",
+      "action": "Revoke illicit OAuth consent",
+      "result": "completed",
+      "evidence": "app-004; Mail.Read + offline_access",
+      "mode": "SIMULATE"
+    },
+    {
+      "timestamp_utc": "2026-11-21T10:24:00Z",
+      "control": "MAILBOX",
+      "action": "Remove external forwarding rule",
+      "result": "completed",
+      "evidence": "Invoice-Review → archive-relay.example.net",
+      "mode": "SIMULATE"
+    },
+    {
+      "timestamp_utc": "2026-11-21T10:24:00Z",
+      "control": "ENDPOINT",
+      "action": "Isolate host and collect triage bundle",
+      "result": "completed",
+      "evidence": "finance-ws-022.example.org; no malware execution observed",
+      "mode": "SIMULATE"
+    }
+  ]
+}

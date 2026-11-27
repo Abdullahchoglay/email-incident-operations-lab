@@ -1,0 +1,57 @@
+{
+  "Event": {
+    "info": "Project 5 synthetic phishing CTI",
+    "date": "2026-11-20",
+    "threat_level_id": "2",
+    "analysis": "2",
+    "distribution": "0",
+    "published": false,
+    "Tag": [
+      {
+        "name": "synthetic"
+      },
+      {
+        "name": "phishing"
+      }
+    ],
+    "Attribute": [
+      {
+        "type": "domain",
+        "value": "login.example.org",
+        "category": "Network activity",
+        "to_ids": true,
+        "comment": "Synthetic indicator only; never resolve or browse it.",
+        "Tag": [
+          {
+            "name": "synthetic"
+          },
+          {
+            "name": "case-003"
+          }
+        ]
+      },
+      {
+        "type": "ip-dst",
+        "value": "198.51.100.101",
+        "category": "Network activity",
+        "to_ids": true,
+        "comment": "Synthetic address associated with the inert host in the lab log.",
+        "Tag": [
+          {
+            "name": "synthetic"
+          },
+          {
+            "name": "case-003"
+          }
+        ]
+      }
+    ],
+    "Object": [
+      {
+        "name": "stix-observed-data",
+        "meta-category": "stix",
+        "description": "Offline interoperability projection; not published."
+      }
+    ]
+  }
+}

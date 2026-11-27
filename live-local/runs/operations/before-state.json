@@ -1,0 +1,136 @@
+{
+  "case004_response": {
+    "case_id": "004-live-local",
+    "endpoint": {
+      "isolated": true,
+      "malware_execution": false,
+      "name": "finance-test-endpoint",
+      "triage_collection": "collected"
+    },
+    "identity": {
+      "account": "finance@example.org",
+      "active_sessions": 0,
+      "oauth_consent": {
+        "granted": false,
+        "revoked": true
+      },
+      "refresh_tokens": 0,
+      "sign_in_blocked": true,
+      "tokens": [
+        {
+          "issued_utc": "2026-11-27T12:54:34Z",
+          "revoked": "true",
+          "token": "[redacted local fixture token]",
+          "token_id": "tok-af14154d9999"
+        }
+      ]
+    },
+    "mailbox": {
+      "forwarding_rule": {
+        "enabled": false,
+        "removed": true,
+        "target": "archive-relay.example.net"
+      }
+    },
+    "message_cluster": {
+      "delivery_state": "purged_or_quarantined",
+      "message_id": "<case004-live-20261125@partner.example.com>",
+      "purge_status": "complete",
+      "recipients": [
+        "finance@example.org",
+        "ap@example.org",
+        "controller@example.org",
+        "audit@example.org",
+        "helpdesk@example.org"
+      ]
+    },
+    "response_actions": [
+      {
+        "action": "Purge local message cluster",
+        "control": "MAIL",
+        "evidence": "{\"adapter\": \"smtp4dev-local-api\", \"http_status\": 200, \"local_messages_seen\": 0, \"status\": \"completed\"}",
+        "mode": "LOCAL_SAFE",
+        "responder": "PYTHON",
+        "result": "completed",
+        "timestamp_utc": "2026-11-27T12:54:35Z"
+      },
+      {
+        "action": "Block sign-in and revoke sessions",
+        "control": "IDENTITY",
+        "evidence": "finance@example.org; active_sessions=0; refresh_tokens=0",
+        "mode": "LOCAL_SAFE",
+        "responder": "PYTHON",
+        "result": "completed",
+        "timestamp_utc": "2026-11-27T12:54:35Z"
+      },
+      {
+        "action": "Revoke local OAuth consent and tokens",
+        "control": "IDENTITY",
+        "evidence": "local-app-004; Mail.Read + offline_access",
+        "mode": "LOCAL_SAFE",
+        "responder": "PYTHON",
+        "result": "completed",
+        "timestamp_utc": "2026-11-27T12:54:35Z"
+      },
+      {
+        "action": "Remove external forwarding rule",
+        "control": "MAILBOX",
+        "evidence": "archive-relay.example.net",
+        "mode": "LOCAL_SAFE",
+        "responder": "PYTHON",
+        "result": "completed",
+        "timestamp_utc": "2026-11-27T12:54:35Z"
+      },
+      {
+        "action": "Contain test endpoint and preserve triage",
+        "control": "ENDPOINT",
+        "evidence": "finance-test-endpoint; malware_execution=false",
+        "mode": "LOCAL_SAFE",
+        "responder": "PYTHON",
+        "result": "completed",
+        "timestamp_utc": "2026-11-27T12:54:35Z"
+      }
+    ]
+  },
+  "observed_utc": "2026-11-27T12:54:36Z",
+  "run_id": "ops-20261127T125436Z",
+  "services": {
+    "control_plane": {
+      "http_status": 200,
+      "latency_ms": 35,
+      "observed_utc": "2026-11-27T12:54:36Z",
+      "response": {
+        "bind": "127.0.0.1",
+        "ok": true,
+        "port": 8765,
+        "safety": "loopback-only"
+      },
+      "status": "healthy",
+      "url": "http://127.0.0.1:8765/health"
+    },
+    "smtp4dev": {
+      "http_status": 200,
+      "latency_ms": 5,
+      "observed_utc": "2026-11-27T12:54:36Z",
+      "response": {
+        "currentPage": 1,
+        "firstRowOnPage": 1,
+        "lastRowOnPage": 0,
+        "pageCount": 0,
+        "pageSize": 1,
+        "results": [],
+        "rowCount": 0
+      },
+      "status": "healthy",
+      "url": "http://127.0.0.1:5000/api/Messages?pageSize=1"
+    }
+  },
+  "smtp_inventory": {
+    "evidence_state": "OBSERVED_LOCAL_ACTION",
+    "http_status": 200,
+    "items": [],
+    "message_count": 0,
+    "observed_utc": "2026-11-27T12:54:36Z",
+    "status": "healthy"
+  }
+}

@@ -1,0 +1,11 @@
+CASE 004 RESPONSE CONSOLE — SIMULATION ONLY
+No network calls. No cloud modules. No real account, mailbox, or endpoint changes.
+Input: C:\Users\talee\Documents\Codex\2026-11-25\help-me-build-project-5-for\outputs\project-5-phishing-triage-lab\cases\case-004-confirmed-account-compromise\evidence\response-state.json
+Approval: ir-lead@example.org at 2026-11-21T10:23:00Z
+[MAIL] Purge clustered message family :: completed => 5 synthetic recipients; cluster PO-4381-REVIEW
+[IDENTITY] Block sign-in and revoke sessions/tokens :: completed => finance@example.org; active_sessions=0; refresh_tokens=0
+[IDENTITY] Revoke illicit OAuth consent :: completed => app-004; Mail.Read + offline_access
+[MAILBOX] Remove external forwarding rule :: completed => Invoice-Review → archive-relay.example.net
+[ENDPOINT] Isolate host and collect triage bundle :: completed => finance-ws-022.example.org; no malware execution observed
+Verification overall_pass = True
+Evidence SHA-256 manifest = C:\Users\talee\Documents\Codex\2026-11-25\help-me-build-project-5-for\outputs\project-5-phishing-triage-lab\cases\case-004-confirmed-account-compromise\artifacts\hash-manifest.csv

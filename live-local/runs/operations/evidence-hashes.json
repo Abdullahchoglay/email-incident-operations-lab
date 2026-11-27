@@ -1,0 +1,52 @@
+[
+  {
+    "file": "after-state.json",
+    "sha256": "ffe81eaca9be9d4f95b44ab0573a41c9960b7b481a4b1e960675f91b2c17e077",
+    "size_bytes": 1196
+  },
+  {
+    "file": "alert-queue.json",
+    "sha256": "b80a71a556508c8e9763930e6759fa3f93e23258e6178ad16097b8b160c6b632",
+    "size_bytes": 1318
+  },
+  {
+    "file": "before-state.json",
+    "sha256": "91e987b70e35c9547850660b45c114eba4033ff7241913506b9c2f4965d1c57d",
+    "size_bytes": 4028
+  },
+  {
+    "file": "change-records.json",
+    "sha256": "1e845c23d0683a9d6259b7fd9246ed31f6b13b8522b8265e00e1051a7f9d9e20",
+    "size_bytes": 996
+  },
+  {
+    "file": "command-output.json",
+    "sha256": "228286ede9804070a444186ff4f6fbac94af5abca5e75c1daf5082964d12fb80",
+    "size_bytes": 1531
+  },
+  {
+    "file": "escalation-record.json",
+    "sha256": "f0ecbabd2d06ad4613ae51a19d0cdbea599b2c78a6891d11dddc30b164b9d915",
+    "size_bytes": 3011
+  },
+  {
+    "file": "events.jsonl",
+    "sha256": "692a783e3388ab67fba3332a032c92d63351a64f23612af2d81d03e2b7501c7b",
+    "size_bytes": 8366
+  },
+  {
+    "file": "operator-transcript.txt",
+    "sha256": "8985ee88bd125725cef090036554c49c4ccb0797b3af190d0ce4f5fbfd5f5ef5",
+    "size_bytes": 866
+  },
+  {
+    "file": "rollback-records.json",
+    "sha256": "39bdb5b75570bf62ed46b7c1072a9ea8bd15270c6927f4748756797d4c513496",
+    "size_bytes": 827
+  },
+  {
+    "file": "scenario-results.json",
+    "sha256": "e707ba424f68dac163f26e2d28c574cc2ac564e4cd6f0cc52917aad7fad6e679",
+    "size_bytes": 2849
+  }
+]

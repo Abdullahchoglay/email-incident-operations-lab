@@ -1,0 +1,104 @@
+{
+  "handoffs": [
+    {
+      "from": "SOC",
+      "reason": "smtp_queue_backlog",
+      "scenario": "01-smtp-queue-backlog",
+      "timestamp_utc": "2026-11-27T12:54:36Z",
+      "to": "NOC"
+    },
+    {
+      "from": "SOC",
+      "reason": "smtp_queue_recovery",
+      "scenario": "01-smtp-queue-backlog",
+      "timestamp_utc": "2026-11-27T12:54:36Z",
+      "to": "NOC"
+    },
+    {
+      "from": "SOC",
+      "reason": "oidc_service_degraded",
+      "scenario": "02-identity-degradation",
+      "timestamp_utc": "2026-11-27T12:54:38Z",
+      "to": "Application administrator"
+    },
+    {
+      "from": "SOC",
+      "reason": "oidc_service_recovered",
+      "scenario": "02-identity-degradation",
+      "timestamp_utc": "2026-11-27T12:54:38Z",
+      "to": "Application administrator"
+    },
+    {
+      "from": "SOC",
+      "reason": "case004_containment",
+      "scenario": "03-case004-compromise",
+      "timestamp_utc": "2026-11-27T12:54:38Z",
+      "to": "Incident responder"
+    },
+    {
+      "from": "SOC",
+      "reason": "synthetic_route_failure",
+      "scenario": "04-dns-routing-failure",
+      "timestamp_utc": "2026-11-27T12:54:38Z",
+      "to": "Infrastructure administrator"
+    },
+    {
+      "from": "SOC",
+      "reason": "route_recovery",
+      "scenario": "04-dns-routing-failure",
+      "timestamp_utc": "2026-11-27T12:54:38Z",
+      "to": "Infrastructure administrator"
+    },
+    {
+      "from": "SOC",
+      "reason": "configuration_drift",
+      "scenario": "05-application-config-drift",
+      "timestamp_utc": "2026-11-27T12:54:38Z",
+      "to": "Application administrator"
+    },
+    {
+      "from": "SOC",
+      "reason": "configuration_rollback",
+      "scenario": "05-application-config-drift",
+      "timestamp_utc": "2026-11-27T12:54:38Z",
+      "to": "Application administrator"
+    },
+    {
+      "from": "SOC",
+      "reason": "certificate_expiry_warning",
+      "scenario": "06-certificate-expiry",
+      "timestamp_utc": "2026-11-27T12:54:38Z",
+      "to": "Infrastructure administrator"
+    },
+    {
+      "from": "SOC",
+      "reason": "certificate_change_recorded",
+      "scenario": "06-certificate-expiry",
+      "timestamp_utc": "2026-11-27T12:54:38Z",
+      "to": "Infrastructure administrator"
+    },
+    {
+      "from": "SOC",
+      "reason": "business_validation",
+      "scenario": "07-benign-business-validation",
+      "timestamp_utc": "2026-11-27T12:54:38Z",
+      "to": "SOC + business owner"
+    },
+    {
+      "from": "SOC",
+      "reason": "response_failure",
+      "scenario": "08-failed-response-retry",
+      "timestamp_utc": "2026-11-27T12:54:41Z",
+      "to": "Incident lead"
+    },
+    {
+      "from": "SOC",
+      "reason": "response_retry",
+      "scenario": "08-failed-response-retry",
+      "timestamp_utc": "2026-11-27T12:54:41Z",
+      "to": "Incident lead"
+    }
+  ],
+  "incident_id": "ops-20261127T125436Z",
+  "status": "recorded"
+}

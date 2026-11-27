@@ -1,0 +1,6 @@
+SYNTHETIC ARTIFACT — CASE 004
+2026-11-21T10:02:11Z action=deliver msgid=case004-901@partner.example.com recipient=finance@example.org spf=pass dkim=pass dmarc=pass cluster=PO-4381-REVIEW delivery_state=delivered
+2026-11-21T10:02:14Z action=deliver msgid=case004-901@partner.example.com recipient=ap@example.org spf=pass dkim=pass dmarc=pass cluster=PO-4381-REVIEW delivery_state=delivered
+2026-11-21T10:02:15Z action=deliver msgid=case004-902@partner.example.com recipient=procurement@example.org spf=pass dkim=pass dmarc=pass cluster=PO-4381-REVIEW delivery_state=delivered subject_variant=updated-purchase-order
+2026-11-21T10:02:17Z action=deliver msgid=case004-903@partner.example.com recipient=buyer@example.org spf=pass dkim=pass dmarc=pass cluster=PO-4381-REVIEW delivery_state=delivered subject_variant=po-review
+2026-11-21T10:02:18Z action=deliver msgid=case004-904@partner.example.com recipient=controller@example.org spf=pass dkim=pass dmarc=pass cluster=PO-4381-REVIEW delivery_state=delivered subject_variant=po-review

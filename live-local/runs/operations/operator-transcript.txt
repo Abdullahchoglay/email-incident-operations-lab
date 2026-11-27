@@ -1,0 +1,14 @@
+PROJECT 5 LOCAL OPERATIONS RUN
+Started: 2026-11-27T12:54:36Z
+Safety: loopback-only; no cloud calls; no real accounts; no external DNS.
+[NOC] sent 4 queue fixtures through smtp4dev
+[NOC] backlog before purge=4; after=0
+[APP] synthetic OIDC outage probe=unavailable; real loopback recovery=healthy
+[SOC] Case 004 containment=verified using existing independent response output
+[INFRA] synthetic route failure=unreachable; local control-plane recovery=reachable
+[APP] detected configuration drift keys=simulated_app_scopes and restored baseline in memory
+[INFRA] certificate metadata warning raised at 7 days; no certificate installed or changed
+[SOC/BUSINESS] Case 001 business validation=benign; no allow-list change
+[LEAD] failed purge adapter recorded and rolled back to safe retry state
+[LEAD] retry=retry_succeeded
+Completed: 2026-11-27T12:55:09Z

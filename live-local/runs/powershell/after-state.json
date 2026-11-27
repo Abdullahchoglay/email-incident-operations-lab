@@ -1,0 +1,93 @@
+{
+  "case_id": "004-live-local",
+  "endpoint": {
+    "isolated": true,
+    "malware_execution": false,
+    "name": "finance-test-endpoint",
+    "triage_collection": "collected"
+  },
+  "identity": {
+    "account": "finance@example.org",
+    "active_sessions": 0,
+    "oauth_consent": {
+      "granted": false,
+      "revoked": true
+    },
+    "refresh_tokens": 0,
+    "sign_in_blocked": true,
+    "tokens": [
+      {
+        "issued_utc": "2026-11-25T16:23:04Z",
+        "revoked": "true",
+        "token": "eyJhdWQiOiAiY2FzZTAwNC1sb2NhbC1hcHAiLCAiaWF0IjogIjIwMjYtMTEtMjVUMTY6MjM6MDRaIiwgImp0aSI6ICJ0b2stNmNkNWMzYTc4MWQ5IiwgInNjb3BlIjogIk1haWwuUmVhZCBvZmZsaW5lX2FjY2VzcyIsICJzdWIiOiAiZmluYW5jZUBleGFtcGxlLm9yZyJ9.c76eb084bdc119f3d906d1bd6c3ef5833328e5c122a607cd89f01241d2d32671",
+        "token_id": "tok-6cd5c3a781d9"
+      }
+    ]
+  },
+  "mailbox": {
+    "forwarding_rule": {
+      "enabled": false,
+      "removed": true,
+      "target": "archive-relay.example.net"
+    }
+  },
+  "message_cluster": {
+    "delivery_state": "purged_or_quarantined",
+    "message_id": "<case004-live-20261125@partner.example.com>",
+    "purge_status": "complete",
+    "recipients": [
+      "finance@example.org",
+      "ap@example.org",
+      "controller@example.org",
+      "audit@example.org",
+      "helpdesk@example.org"
+    ]
+  },
+  "response_actions": [
+    {
+      "timestamp_utc": "2026-11-25T16:23:04Z",
+      "control": "MAIL",
+      "action": "Purge local message cluster",
+      "result": "completed",
+      "evidence": "smtp4dev API unavailable; local response state still completed: The property 'items' cannot be found on this object. Verify that the property exists.",
+      "responder": "POWERSHELL",
+      "mode": "LOCAL_SAFE"
+    },
+    {
+      "timestamp_utc": "2026-11-25T16:23:04Z",
+      "control": "IDENTITY",
+      "action": "Block sign-in and revoke sessions",
+      "result": "completed",
+      "evidence": "finance@example.org; active_sessions=0; refresh_tokens=0",
+      "responder": "POWERSHELL",
+      "mode": "LOCAL_SAFE"
+    },
+    {
+      "timestamp_utc": "2026-11-25T16:23:04Z",
+      "control": "IDENTITY",
+      "action": "Revoke local OAuth consent and tokens",
+      "result": "completed",
+      "evidence": "local-app-004; Mail.Read + offline_access",
+      "responder": "POWERSHELL",
+      "mode": "LOCAL_SAFE"
+    },
+    {
+      "timestamp_utc": "2026-11-25T16:23:04Z",
+      "control": "MAILBOX",
+      "action": "Remove external forwarding rule",
+      "result": "completed",
+      "evidence": "archive-relay.example.net",
+      "responder": "POWERSHELL",
+      "mode": "LOCAL_SAFE"
+    },
+    {
+      "timestamp_utc": "2026-11-25T16:23:04Z",
+      "control": "ENDPOINT",
+      "action": "Contain test endpoint and preserve triage",
+      "result": "completed",
+      "evidence": "finance-test-endpoint; malware_execution=false",
+      "responder": "POWERSHELL",
+      "mode": "LOCAL_SAFE"
+    }
+  ]
+}

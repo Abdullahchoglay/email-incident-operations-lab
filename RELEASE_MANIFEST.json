@@ -1,0 +1,41 @@
+{
+  "case_count": 4,
+  "design": "single staged investigation from reported email to verified recovery",
+  "evidence_roots": [
+    "cases/",
+    "live-local/runs/operations/",
+    "live-local/runs/vm-lab/",
+    "live-local/screenshots/operations/"
+  ],
+  "execution_stages": [
+    "triage",
+    "local-control-plane",
+    "operations-bridge",
+    "isolated-vm-boundary",
+    "assurance-and-handoff"
+  ],
+  "generated_utc": "2026-11-27T14:01:25Z",
+  "operations_scenario_count": 8,
+  "project_id": "project-5-phishing-triage-incident-operations-lab",
+  "safety": {
+    "external_mail": false,
+    "guest_configuration_changed": false,
+    "guest_credentials_recorded": false,
+    "live_suspicious_links": false,
+    "manual_guest_unlock": true,
+    "network": "loopback services and private AD-LAB VM network",
+    "published": false,
+    "real_credentials": false,
+    "real_inbox": false
+  },
+  "screenshot_count": 48,
+  "title": "Project 5 \u2014 Phishing Email Triage and Incident Operations Lab",
+  "validation": {
+    "markdown_links": "passed during release run",
+    "operations_verifier": "PASS",
+    "python_compile": "passed during release run",
+    "repository_validator": "passed during release run",
+    "secret_and_external_url_scan": "passed for generated evidence",
+    "vm_verifier": "PASS"
+  }
+}

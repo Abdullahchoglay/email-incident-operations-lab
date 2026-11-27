@@ -1,0 +1,3 @@
+SYNTHETIC ARTIFACT — CASE 003
+2026-11-20T09:14:02Z action=deliver msgid=case003-442@mailer.example.net recipient=analyst@example.org spf=pass dkim=pass dmarc=fail policy=deliver-with-warning url_reputation=unknown
+2026-11-20T09:16:51Z action=post_delivery_alert msgid=case003-442@mailer.example.net reason=user_report

@@ -1,0 +1,4 @@
+SYNTHETIC ARTIFACT — CASE 002
+2026-11-19T13:05:41Z action=receive msgid=case002-771@paypa1.example.net recipient=analyst@example.org spf=fail dkim=none dmarc=fail policy=brand-impersonation
+2026-11-19T13:05:42Z action=quarantine msgid=case002-771@paypa1.example.net reason=auth-failure+lookalike-disposition
+# No release or delivery event is present for this message.

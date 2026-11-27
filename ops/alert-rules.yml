@@ -1,0 +1,27 @@
+alerts:
+  - id: OPS-NOC-001
+    signal: smtp_queue_backlog
+    owner: NOC
+    severity: P2
+    action: inspect delivery state, scope recipients, escalate to mail operations
+    false_positive: planned test messages must carry the operations fixture marker
+  - id: APP-IDP-001
+    signal: oidc_service_degraded
+    owner: application administrator
+    severity: P1
+    action: confirm dependency health, preserve identity evidence, validate recovery
+  - id: APP-CONFIG-001
+    signal: configuration_drift
+    owner: application administrator
+    severity: P2
+    action: compare baseline, approve rollback, verify effective state
+  - id: INFRA-NET-001
+    signal: synthetic_route_failure
+    owner: infrastructure administrator
+    severity: P2
+    action: test dependency path and recover only the affected fixture
+  - id: INFRA-CERT-001
+    signal: certificate_expiry_warning
+    owner: infrastructure administrator
+    severity: P2
+    action: create change record; never install a real certificate in this lab

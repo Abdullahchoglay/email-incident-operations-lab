@@ -1,0 +1,4 @@
+SYNTHETIC ARTIFACT — CASE 004 — WINDOW 2026-11-21T10:00:00Z/2026-11-21T10:40:00Z
+2026-11-21T10:16:21Z user=finance@example.org event=forwarding_rule_created rule=Invoice-Review target=archive-relay.example.net enabled=true actor=finance@example.org
+2026-11-21T10:16:23Z user=finance@example.org event=mailbox_access folder=Inbox actor=app-004 access=read count=12
+2026-11-21T10:17:10Z user=finance@example.org event=sent_item_created recipient=controller@example.org subject=RE: updated purchase order actor=app-004

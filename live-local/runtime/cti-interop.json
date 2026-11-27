@@ -1,0 +1,11 @@
+{
+  "classification": "OBSERVED_LOCAL_ACTION",
+  "stix_objects": 8,
+  "misp_attributes": 2,
+  "opencti_entities": 5,
+  "relationships": 1,
+  "misp_export": "integrations/misp-case003-event.json",
+  "opencti_mapping": "integrations/opencti-case003-mapping.json",
+  "published": false,
+  "safety": "offline files only; no MISP/OpenCTI server or sharing"
+}

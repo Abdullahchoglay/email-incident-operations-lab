@@ -1,0 +1,25 @@
+{
+  "name": "project-5-email-to-operations",
+  "nodes": [
+    {"id": "reported-email", "owner": "SOC", "evidence": "synthetic"},
+    {"id": "smtp-intake", "owner": "NOC", "evidence": "observed_local"},
+    {"id": "triage-control-plane", "owner": "SOC", "evidence": "observed_local"},
+    {"id": "identity-oidc", "owner": "application-admin", "evidence": "mixed"},
+    {"id": "mailbox-rule", "owner": "application-admin", "evidence": "simulated"},
+    {"id": "endpoint", "owner": "systems-admin", "evidence": "mixed"},
+    {"id": "dns-routing", "owner": "infrastructure-admin", "evidence": "mixed"},
+    {"id": "incident-bridge", "owner": "incident-lead", "evidence": "observed_local"}
+  ],
+  "edges": [
+    ["reported-email", "smtp-intake"],
+    ["smtp-intake", "triage-control-plane"],
+    ["triage-control-plane", "identity-oidc"],
+    ["triage-control-plane", "mailbox-rule"],
+    ["triage-control-plane", "endpoint"],
+    ["smtp-intake", "dns-routing"],
+    ["identity-oidc", "incident-bridge"],
+    ["mailbox-rule", "incident-bridge"],
+    ["endpoint", "incident-bridge"],
+    ["dns-routing", "incident-bridge"]
+  ]
+}

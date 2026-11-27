@@ -1,0 +1,18 @@
+{
+  "assertions": [
+    "eight scenario IDs",
+    "timestamped events",
+    "SMTP backlog and recovery",
+    "OIDC degradation and recovery",
+    "Case 004 containment linkage",
+    "DNS/routing fault and recovery",
+    "configuration drift",
+    "certificate warning",
+    "benign business validation",
+    "failed response and retry",
+    "evidence hashes",
+    "secret and URL scan"
+  ],
+  "failures": [],
+  "status": "PASS"
+}

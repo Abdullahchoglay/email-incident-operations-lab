@@ -1,0 +1,16 @@
+SYNTHETIC ARTIFACT — CASE 004 — DO NOT SEND OR OPEN
+Message-ID: <case004-901@partner.example.com>
+Date: Fri, 21 Nov 2026 10:02:10 +0000
+From: "Partner Document Center" <documents@partner.example.com>
+To: finance@example.org
+Subject: Review updated purchase order
+Reply-To: documents@partner.example.com
+Return-Path: <mailer@partner.example.com>
+Received: from relay.partner.example.com (192.0.2.144) by mx.example.org with ESMTPS;
+        Fri, 21 Nov 2026 10:02:11 +0000
+Authentication-Results: mx.example.org;
+        spf=pass smtp.mailfrom=partner.example.com;
+        dkim=pass header.d=partner.example.com header.s=mail2026;
+        dmarc=pass header.from=partner.example.com
+X-Synthetic-URL: hxxps://docs.example[.]net/share/PO-4381
+X-Synthetic-Campaign: PO-4381-REVIEW

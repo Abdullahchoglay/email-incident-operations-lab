@@ -1,0 +1,10 @@
+{"details": "Wazuh-Primary adapter 1 disconnected before boot", "event_type": "wazuh_nat_temporarily_disconnected", "evidence_state": "OBSERVED_LOCAL_ACTION", "result": "requested", "timestamp_utc": "2026-11-27T12:55:12Z"}
+{"event_type": "vm_start_requested", "evidence_state": "OBSERVED_LOCAL_ACTION", "result": true, "timestamp_utc": "2026-11-27T12:55:22Z", "vm": "AD-DC01"}
+{"event_type": "vm_running", "evidence_state": "OBSERVED_LOCAL_ACTION", "network": "AD-LAB", "result": "running", "timestamp_utc": "2026-11-27T12:55:22Z", "vm": "AD-DC01"}
+{"event_type": "vm_start_requested", "evidence_state": "OBSERVED_LOCAL_ACTION", "result": true, "timestamp_utc": "2026-11-27T12:55:30Z", "vm": "Wazuh-Primary"}
+{"event_type": "vm_running", "evidence_state": "OBSERVED_LOCAL_ACTION", "network": "AD-LAB", "result": "running", "timestamp_utc": "2026-11-27T12:55:30Z", "vm": "Wazuh-Primary"}
+{"event_type": "vm_observed_running", "evidence_state": "OBSERVED_LOCAL_ACTION", "internal_network": "AD-LAB", "result": "running", "timestamp_utc": "2026-11-27T12:55:35Z", "vm": "AD-DC01"}
+{"event_type": "vm_observed_running", "evidence_state": "OBSERVED_LOCAL_ACTION", "internal_network": "AD-LAB", "result": "running", "timestamp_utc": "2026-11-27T12:55:35Z", "vm": "Wazuh-Primary"}
+{"event_type": "vm_stopped", "evidence_state": "OBSERVED_LOCAL_ACTION", "result": "poweroff", "timestamp_utc": "2026-11-27T12:56:23Z", "vm": "Wazuh-Primary"}
+{"event_type": "vm_stopped", "evidence_state": "OBSERVED_LOCAL_ACTION", "result": "poweroff", "timestamp_utc": "2026-11-27T12:57:10Z", "vm": "AD-DC01"}
+{"event_type": "wazuh_nat_restored", "evidence_state": "OBSERVED_LOCAL_ACTION", "result": true, "timestamp_utc": "2026-11-27T12:57:10Z"}

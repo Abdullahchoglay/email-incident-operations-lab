@@ -1,0 +1,47 @@
+{
+  "case_id": "004-live-local",
+  "endpoint": {
+    "isolated": false,
+    "malware_execution": false,
+    "name": "finance-test-endpoint",
+    "triage_collection": "collected"
+  },
+  "identity": {
+    "account": "finance@example.org",
+    "active_sessions": 2,
+    "oauth_consent": {
+      "granted": true,
+      "revoked": false
+    },
+    "refresh_tokens": 1,
+    "sign_in_blocked": false,
+    "tokens": [
+      {
+        "issued_utc": "2026-11-25T16:23:04Z",
+        "revoked": "false",
+        "token": "eyJhdWQiOiAiY2FzZTAwNC1sb2NhbC1hcHAiLCAiaWF0IjogIjIwMjYtMTEtMjVUMTY6MjM6MDRaIiwgImp0aSI6ICJ0b2stNmNkNWMzYTc4MWQ5IiwgInNjb3BlIjogIk1haWwuUmVhZCBvZmZsaW5lX2FjY2VzcyIsICJzdWIiOiAiZmluYW5jZUBleGFtcGxlLm9yZyJ9.c76eb084bdc119f3d906d1bd6c3ef5833328e5c122a607cd89f01241d2d32671",
+        "token_id": "tok-6cd5c3a781d9"
+      }
+    ]
+  },
+  "mailbox": {
+    "forwarding_rule": {
+      "enabled": true,
+      "removed": false,
+      "target": "archive-relay.example.net"
+    }
+  },
+  "message_cluster": {
+    "delivery_state": "delivered",
+    "message_id": "<case004-live-20261125@partner.example.com>",
+    "purge_status": "not_started",
+    "recipients": [
+      "finance@example.org",
+      "ap@example.org",
+      "controller@example.org",
+      "audit@example.org",
+      "helpdesk@example.org"
+    ]
+  },
+  "response_actions": []
+}

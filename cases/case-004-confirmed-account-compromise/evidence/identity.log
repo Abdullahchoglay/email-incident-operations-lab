@@ -1,0 +1,5 @@
+SYNTHETIC ARTIFACT — CASE 004 — WINDOW 2026-11-21T10:00:00Z/2026-11-21T10:40:00Z
+2026-11-21T10:15:29Z user=finance@example.org event=oauth_consent app=Document-Sync-Helper app_id=app-004 scopes=Mail.Read,offline_access result=success
+2026-11-21T10:15:31Z user=finance@example.org event=token_issuance app_id=app-004 token_type=access+refresh result=success
+2026-11-21T10:16:02Z user=finance@example.org event=sign_in_success source_ip=198.51.100.44 device=unknown risk=high result=success
+2026-11-21T10:16:03Z user=finance@example.org event=mfa_satisfied method=existing_session result=success

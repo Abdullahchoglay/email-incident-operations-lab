@@ -1,0 +1,21 @@
+services:
+  smtp4dev:
+    owner: NOC / mail operations
+    health: http://127.0.0.1:5000/api/Messages?pageSize=1
+    evidence: observed_local
+  mailpit:
+    owner: NOC / mail operations
+    health: http://127.0.0.1:8026/api/v1/messages?limit=1
+    evidence: observed_local
+  control-plane:
+    owner: identity platform / application administration
+    health: http://127.0.0.1:8765/health
+    evidence: observed_local
+  endpoint-fixture:
+    owner: systems administration
+    health: local Case 004 endpoint evidence
+    evidence: simulated_control_event
+  dns-route-fixture:
+    owner: infrastructure administration
+    health: local TCP probe plus labelled synthetic fault
+    evidence: mixed

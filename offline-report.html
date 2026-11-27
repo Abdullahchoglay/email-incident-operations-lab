@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project 5 — Phishing Email Triage Lab</title>
+  <style>
+    :root { --ink:#17324d; --muted:#526579; --line:#d6dee8; --bg:#f4f7fb; --good:#d9f2df; --warn:#fff0c2; --bad:#ffd9d9; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 "Segoe UI",Arial,sans-serif; }
+    main { max-width:1180px; margin:32px auto; padding:0 20px 48px; }
+    header { background:var(--ink); color:white; padding:34px 38px; border-radius:16px; box-shadow:0 8px 24px #17324d22; }
+    h1 { margin:0 0 8px; font-size:34px; } h2 { margin-top:38px; border-bottom:2px solid var(--line); padding-bottom:8px; }
+    h3 { margin-bottom:6px; } .muted { color:var(--muted); } .safety { background:var(--warn); border-left:6px solid #b18400; padding:14px 18px; border-radius:8px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; } .card { background:white; border:1px solid var(--line); border-radius:12px; padding:18px; }
+    .good { background:var(--good); } .bad { background:var(--bad); } .pill { display:inline-block; border-radius:999px; padding:3px 10px; font-weight:700; font-size:13px; }
+    table { width:100%; border-collapse:collapse; background:white; } th,td { text-align:left; padding:10px 12px; border:1px solid var(--line); vertical-align:top; } th { background:#e6eef7; }
+    img { max-width:100%; border:1px solid var(--line); border-radius:10px; background:white; } figure { margin:0 0 18px; } figcaption { color:var(--muted); font-size:13px; margin-top:5px; }
+    .visuals { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; } .small { font-size:14px; }
+    footer { margin-top:40px; color:var(--muted); font-size:13px; }
+    @media (max-width:800px) { .grid,.visuals { grid-template-columns:1fr; } h1 { font-size:28px; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Project 5 — Phishing Email Triage and Incident Investigation Lab</h1>
+    <div>Offline portfolio briefing • synthetic evidence • no cloud or paid account required</div>
+  </header>
+
+  <p class="safety"><strong>Safety boundary:</strong> every message, domain, log, IP, identity, and screenshot is synthetic. URLs remain inert as <code>hxxps://</code> and/or <code>[.]</code>. No real inbox, credential collection, outbound email, or live suspicious link is used.</p>
+
+  <h2>Executive summary</h2>
+  <div class="grid">
+    <section class="card good"><h3>Case 001 · P4</h3><span class="pill">Benign / legitimate</span><p>Aligned SPF, DKIM, and DMARC. No user endpoint activity in the supplied window. Close after business-context confirmation.</p></section>
+    <section class="card"><h3>Case 002 · P3</h3><span class="pill" style="background:#fff0c2">Malicious attempt</span><p>Lookalike sender, authentication failures, and quarantine. No delivery, DNS, or endpoint interaction evidence.</p></section>
+    <section class="card bad"><h3>Case 003 · P2</h3><span class="pill">Click confirmed</span><p>DMARC alignment failure, matching workstation DNS, and blocked browser navigation. No form POST or identity sign-in is confirmed.</p></section>
+    <section class="card bad"><h3>Case 004 · P1</h3><span class="pill">Confirmed compromise</span><p>OAuth consent, token issuance, high-risk sign-in, mailbox forwarding, and five-recipient scope. Simulation-only containment passes all assertions.</p></section>
+  </div>
+
+  <h2>Comparative decision table</h2>
+  <table>
+    <thead><tr><th>Signal</th><th>Case 001</th><th>Case 002</th><th>Case 003</th></tr></thead>
+    <tbody>
+      <tr><th>Authentication</th><td>SPF/DKIM/DMARC pass and align</td><td>SPF fail; DKIM none; DMARC fail</td><td>SPF/DKIM pass for non-aligned domain; DMARC fail</td></tr>
+      <tr><th>Exposure</th><td>Scanner DNS only</td><td>Quarantined before delivery</td><td>Workstation query and blocked navigation</td></tr>
+      <tr><th>Impact evidence</th><td>None in supplied window</td><td>None in supplied window</td><td>No download, form POST, or sign-in</td></tr>
+      <tr><th>Response</th><td>Document and coach</td><td>Purge, block, scope</td><td>Preserve, contain, inspect, review identity</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Analyst method</h2>
+  <ol><li>Preserve the message and key identifiers.</li><li>Interpret SPF, DKIM, DMARC, and alignment.</li><li>Correlate mail, DNS, endpoint, and identity evidence.</li><li>Normalize a UTC timeline.</li><li>Separate maliciousness from impact; assign verdict, confidence, and priority.</li><li>State what evidence would change the verdict.</li></ol>
+
+  <h2>Visual walkthrough</h2>
+  <div class="visuals">
+    <figure><img src="screenshots/portfolio/triage-queue.png" alt="Synthetic SOC intake queue"><figcaption>Figure 1 — intake queue and proportional priority.</figcaption></figure>
+    <figure><img src="screenshots/portfolio/auth-comparison.png" alt="Synthetic SPF DKIM DMARC comparison"><figcaption>Figure 2 — authentication and alignment comparison.</figcaption></figure>
+    <figure><img src="screenshots/portfolio/evidence-correlation.png" alt="Synthetic evidence correlation chain"><figcaption>Figure 3 — independent evidence chain for Case 003.</figcaption></figure>
+    <figure><img src="screenshots/portfolio/severity-matrix.png" alt="Synthetic severity decision matrix"><figcaption>Figure 4 — maliciousness versus impact.</figcaption></figure>
+    <figure><img src="screenshots/portfolio/evidence-quality-board.png" alt="Synthetic observed assumed unknown board"><figcaption>Figure 5 — observed, assumed, and unknown evidence.</figcaption></figure>
+    <figure><img src="screenshots/portfolio/executive-briefing.png" alt="Synthetic executive incident briefing"><figcaption>Figure 6 — concise incident handoff for Case 003.</figcaption></figure>
+    <figure><img src="screenshots/portfolio/stix-graph.png" alt="Synthetic STIX threat intelligence graph"><figcaption>Figure 7 — machine-readable CTI relationships.</figcaption></figure>
+    <figure><img src="screenshots/portfolio/business-operating-model.png" alt="Synthetic business operating model"><figcaption>Figure 8 — owners, approvals, and rollback.</figcaption></figure>
+    <figure><img src="cases/case-004-confirmed-account-compromise/screenshots/response-console.png" alt="Synthetic PowerShell response console"><figcaption>Figure 9 — simulation-only response execution.</figcaption></figure>
+    <figure><img src="cases/case-004-confirmed-account-compromise/screenshots/before-after.png" alt="Synthetic containment before and after"><figcaption>Figure 10 — verified state change across control planes.</figcaption></figure>
+  </div>
+
+  <h2>Reproducibility</h2>
+  <p class="small">The raw artifacts remain under <code>cases/</code>. The normalized index is <code>data/normalized-events.csv</code>. Run <code>tools/summarize_case.ps1 -CaseId 003</code> to print the local UTC timeline and event counts. Run <code>tools/validate_lab.ps1</code> to verify structure and inert-link safety.</p>
+
+  <footer>NOT FROM A REAL SYSTEM • TRAINING ONLY • Keep local until you choose to publish.</footer>
+</main>
+</body>
+</html>

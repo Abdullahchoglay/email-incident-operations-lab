@@ -1,0 +1,15 @@
+# Local analyst notes or exports
+*.eml
+*.msg
+*.pcap
+*.zip
+*.7z
+notes-private/
+live-local/integrations/*.zip
+live-local/integrations/*.exe
+live-local/integrations/jdk21/
+live-local/integrations/keycloak/
+__pycache__/
+live-local/runtime/*.db
+live-local/runtime/*.db-*
+live-local/runtime/control-plane.ready

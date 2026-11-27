@@ -1,0 +1,5 @@
+SYNTHETIC ARTIFACT — CASE 004 — WINDOW 2026-11-21T10:00:00Z/2026-11-21T10:30:00Z
+2026-11-21T10:15:04Z host=finance-ws-022.example.org user=finance@example.org process=msedge.exe event=blocked_navigation url=hxxps://docs.example[.]net/share/PO-4381
+2026-11-21T10:15:05Z host=finance-ws-022.example.org user=finance@example.org process=msedge.exe event=download count=0
+2026-11-21T10:15:06Z host=finance-ws-022.example.org user=finance@example.org process=child_process count=0
+2026-11-21T10:15:07Z host=finance-ws-022.example.org user=finance@example.org event=edr_collection status=available

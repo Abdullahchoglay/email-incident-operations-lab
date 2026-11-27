@@ -1,0 +1,3 @@
+SYNTHETIC ARTIFACT — CASE 001 — WINDOW 2026-11-18T08:35:00Z/09:00:00Z
+2026-11-18T08:42:19Z source=mail-scan-01.example.org resolver=resolver-01 query=billing.example.com type=A answer=192.0.2.90 purpose=automated-url-scan
+# No query from a user workstation is present in this supplied window.

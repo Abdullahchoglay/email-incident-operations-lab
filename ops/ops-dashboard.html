@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Project 5 Operations Bridge</title>
+  <style>
+    body{font-family:Segoe UI,Arial,sans-serif;background:#f4f7fb;color:#17324d;margin:2rem}
+    main{max-width:1100px;margin:auto;background:#fff;border:1px solid #b6c2d2;padding:2rem}
+    .banner{background:#17324d;color:#fff;padding:1rem;font-weight:700}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem}
+    .card{border:1px solid #d6dee8;border-radius:6px;padding:1rem;background:#fbfcfe}
+    .pass{color:#1e6b35;font-weight:700}.sim{color:#8a5b00;font-weight:700}
+    table{border-collapse:collapse;width:100%;margin:1rem 0}th,td{border:1px solid #d6dee8;padding:.55rem;text-align:left}th{background:#e6eef7}
+    code{background:#eef2f7;padding:.1rem .3rem}
+  </style>
+</head>
+<body>
+<main>
+  <div class="banner">PROJECT 5 OPERATIONS BRIDGE — LOOPBACK-ONLY LOCAL EVIDENCE</div>
+  <p>This static dashboard is a reviewer-friendly summary of the executable run. It contains no scripts, external resources, credentials, or live links.</p>
+  <h2>Operating model</h2>
+  <p>Reported email → evidence triage → NOC alert → application/identity, systems, and infrastructure handoffs → response → verified recovery.</p>
+  <div class="grid">
+    <div class="card"><h3>NOC</h3><p>Queue health, priority, SLA, escalation, recovery.</p></div>
+    <div class="card"><h3>Application admin</h3><p>OAuth scopes, identity dependency, configuration drift, rollback.</p></div>
+    <div class="card"><h3>Systems admin</h3><p>Endpoint evidence, process context, containment and triage.</p></div>
+    <div class="card"><h3>Infrastructure admin</h3><p>SMTP, DNS/routing, certificate metadata, dependency recovery.</p></div>
+  </div>
+  <h2>Scenario coverage</h2>
+  <table>
+    <tr><th>Scenario</th><th>Owner</th><th>Outcome</th><th>Evidence state</th></tr>
+    <tr><td>SMTP backlog and recovery</td><td>NOC</td><td class="pass">Recovered</td><td>Observed local action</td></tr>
+    <tr><td>Identity/OIDC degradation</td><td>Application administrator</td><td class="pass">Recovered</td><td>Observed probe + fixture fault</td></tr>
+    <tr><td>Case 004 compromise</td><td>Incident response</td><td class="pass">Containment verified</td><td>Observed response output + simulated case events</td></tr>
+    <tr><td>DNS/routing failure</td><td>Infrastructure administrator</td><td class="pass">Recovery probe passed</td><td class="sim">Synthetic fault</td></tr>
+    <tr><td>Application configuration drift</td><td>Application administrator</td><td class="pass">Baseline restored</td><td>Observed local comparison</td></tr>
+    <tr><td>Certificate expiry warning</td><td>Infrastructure administrator</td><td class="sim">Change planned</td><td class="sim">Synthetic metadata</td></tr>
+    <tr><td>Benign business validation</td><td>SOC + business owner</td><td class="pass">Closed benign</td><td>Observed local evidence lookup</td></tr>
+    <tr><td>Failed response and retry</td><td>Incident lead</td><td class="pass">Retry succeeded</td><td>Observed local failure and recovery</td></tr>
+  </table>
+  <h2>Evidence locations</h2>
+  <ul>
+    <li><code>live-local/runs/operations/events.jsonl</code> — UTC event ledger</li>
+    <li><code>live-local/runs/operations/alert-queue.json</code> — NOC queue</li>
+    <li><code>live-local/runs/operations/change-records.json</code> and <code>rollback-records.json</code></li>
+    <li><code>live-local/runs/operations/verification-report.json</code> — independent verifier</li>
+  </ul>
+  <p><strong>Boundary:</strong> local proof demonstrates orchestration and evidence handling. It is not a production Microsoft 365, Entra ID, Defender, corporate endpoint, or distributed network.</p>
+</main>
+</body>
+</html>

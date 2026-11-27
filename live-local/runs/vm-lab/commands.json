@@ -1,0 +1,104 @@
+[
+  {
+    "command": [
+      "C:\\Program Files\\Oracle\\VirtualBox\\VBoxManage.exe",
+      "list",
+      "vms"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "\"Wazuh\" {58dda140-33a6-4248-b4bc-5d1d099aaeb4}\n\"Wazuh-Primary\" {138989a2-098f-446a-82a2-e16d8479eef5}\n\"AD-DC01\" {711bfdc1-68fa-41d7-a404-0a20037882ec}"
+  },
+  {
+    "command": [
+      "C:\\Program Files\\Oracle\\VirtualBox\\VBoxManage.exe",
+      "modifyvm",
+      "Wazuh-Primary",
+      "--cableconnected1",
+      "off"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  {
+    "command": [
+      "C:\\Program Files\\Oracle\\VirtualBox\\VBoxManage.exe",
+      "startvm",
+      "AD-DC01",
+      "--type",
+      "headless"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "Waiting for VM \"AD-DC01\" to power on...\nVM \"AD-DC01\" has been successfully started."
+  },
+  {
+    "command": [
+      "C:\\Program Files\\Oracle\\VirtualBox\\VBoxManage.exe",
+      "startvm",
+      "Wazuh-Primary",
+      "--type",
+      "headless"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "Waiting for VM \"Wazuh-Primary\" to power on...\nVM \"Wazuh-Primary\" has been successfully started."
+  },
+  {
+    "command": [
+      "C:\\Program Files\\Oracle\\VirtualBox\\VBoxManage.exe",
+      "controlvm",
+      "Wazuh-Primary",
+      "acpipowerbutton"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  {
+    "command": [
+      "C:\\Program Files\\Oracle\\VirtualBox\\VBoxManage.exe",
+      "controlvm",
+      "Wazuh-Primary",
+      "poweroff"
+    ],
+    "returncode": 0,
+    "stderr": "0%...10%...20%...30%...40%...50%...60%...70%...80%...90%...100%",
+    "stdout": ""
+  },
+  {
+    "command": [
+      "C:\\Program Files\\Oracle\\VirtualBox\\VBoxManage.exe",
+      "controlvm",
+      "AD-DC01",
+      "acpipowerbutton"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  {
+    "command": [
+      "C:\\Program Files\\Oracle\\VirtualBox\\VBoxManage.exe",
+      "controlvm",
+      "AD-DC01",
+      "poweroff"
+    ],
+    "returncode": 0,
+    "stderr": "0%...10%...20%...30%...40%...50%...60%...70%...80%...90%...100%",
+    "stdout": ""
+  },
+  {
+    "command": [
+      "C:\\Program Files\\Oracle\\VirtualBox\\VBoxManage.exe",
+      "modifyvm",
+      "Wazuh-Primary",
+      "--cableconnected1",
+      "on"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": ""
+  }
+]

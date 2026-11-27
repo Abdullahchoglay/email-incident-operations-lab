@@ -1,0 +1,9 @@
+PROJECT 5 EXISTING-VM HANDS-ON RUN
+Started: 2026-11-27T12:55:10Z
+Safety: VirtualBox private/internal lab only; owner-assisted guest unlock; no password captured; no host firewall or external network changes.
+Disconnected Wazuh-Primary NAT adapter for the duration of the isolated run.
+Observed both existing VMs running on the AD-LAB internal network.
+Captured one sanitized AD-DC01 desktop image after manual unlock; no guest configuration changed.
+Restored Wazuh-Primary NAT cable state to its original value.
+Completed: 2026-11-27T12:57:10Z
+VM state after run: AD-DC01=poweroff, Wazuh-Primary=poweroff

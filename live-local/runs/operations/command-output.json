@@ -1,0 +1,34 @@
+[
+  {
+    "command": "(Get-Date).ToUniversalTime().ToString('o')",
+    "evidence_state": "OBSERVED_LOCAL_ACTION",
+    "observed_utc": "2026-11-27T12:54:44Z",
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "2026-11-27T12:54:44.4734998Z"
+  },
+  {
+    "command": "$PSVersionTable.PSVersion.ToString()",
+    "evidence_state": "OBSERVED_LOCAL_ACTION",
+    "observed_utc": "2026-11-27T12:54:47Z",
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "5.1.26100.10068"
+  },
+  {
+    "command": "Get-CimInstance Win32_OperatingSystem | Select-Object Caption,Version,LastBootUpTime | ConvertTo-Json -Compress",
+    "evidence_state": "OBSERVED_LOCAL_ACTION",
+    "observed_utc": "2026-11-27T12:54:54Z",
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "{\"Caption\":\"Microsoft Windows 11 Home\",\"Version\":\"10.0.26300\",\"LastBootUpTime\":\"\\/Date(1795676917853)\\/\"}"
+  },
+  {
+    "command": "Get-NetTCPConnection -State Listen | Where-Object LocalAddress -eq '127.0.0.1' | Select-Object -First 20 LocalAddress,LocalPort,OwningProcess | ConvertTo-Json -Compress",
+    "evidence_state": "OBSERVED_LOCAL_ACTION",
+    "observed_utc": "2026-11-27T12:55:09Z",
+    "returncode": -1,
+    "stderr": "Command '['powershell.exe', '-NoProfile', '-NonInteractive', '-Command', \"Get-NetTCPConnection -State Listen | Where-Object LocalAddress -eq '127.0.0.1' | Select-Object -First 20 LocalAddress,LocalPort,OwningProcess | ConvertTo-Json -Compress\"]' timed out after 15 seconds",
+    "stdout": ""
+  }
+]

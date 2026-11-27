@@ -1,0 +1,37 @@
+[
+  {
+    "change_id": "CHG-OPS-001",
+    "owner": "NOC",
+    "scenario": "01-smtp-queue-backlog",
+    "status": "recovered",
+    "timestamp_utc": "2026-11-27T12:54:36Z"
+  },
+  {
+    "change_id": "CHG-OPS-002",
+    "owner": "Application administrator",
+    "scenario": "02-identity-degradation",
+    "status": "healthy",
+    "timestamp_utc": "2026-11-27T12:54:38Z"
+  },
+  {
+    "change_id": "CHG-OPS-005",
+    "owner": "Application administrator",
+    "scenario": "05-application-config-drift",
+    "status": "detected",
+    "timestamp_utc": "2026-11-27T12:54:38Z"
+  },
+  {
+    "change_id": "CHG-OPS-006",
+    "owner": "Infrastructure administrator",
+    "scenario": "06-certificate-expiry",
+    "status": "planned",
+    "timestamp_utc": "2026-11-27T12:54:38Z"
+  },
+  {
+    "change_id": "CHG-OPS-008",
+    "owner": "Incident lead",
+    "scenario": "08-failed-response-retry",
+    "status": "retry_succeeded",
+    "timestamp_utc": "2026-11-27T12:54:41Z"
+  }
+]

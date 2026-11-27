@@ -1,0 +1,40 @@
+{
+  "case_id": "004",
+  "approval": {
+    "incident_lead": "ir-lead@example.org",
+    "approved_at": "2026-11-21T10:23:00Z",
+    "approval_scope": "synthetic simulation only"
+  },
+  "message_cluster": {
+    "cluster_id": "PO-4381-REVIEW",
+    "recipients": 5,
+    "delivery_state": "delivered",
+    "purge_status": "not_started"
+  },
+  "identity": {
+    "user": "finance@example.org",
+    "account_enabled": true,
+    "sign_in_blocked": false,
+    "active_sessions": 3,
+    "refresh_tokens": 2,
+    "oauth_consent": {
+      "app_id": "app-004",
+      "app_name": "Document-Sync-Helper",
+      "granted": true,
+      "scopes": ["Mail.Read", "offline_access"]
+    }
+  },
+  "mailbox": {
+    "forwarding_rule": {
+      "name": "Invoice-Review",
+      "target": "archive-relay.example.net",
+      "enabled": true
+    },
+    "suspicious_access_count": 12
+  },
+  "endpoint": {
+    "host": "finance-ws-022.example.org",
+    "isolated": false,
+    "triage_collection": "not_started"
+  }
+}

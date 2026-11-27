@@ -1,0 +1,23 @@
+title: Phishing Click Followed By Download Or Form Post
+id: 6a4d0f63-68f1-4aa9-a8b0-000000000002
+status: test
+description: Correlates a browser navigation to a message host with a download or form POST shortly afterward.
+author: Project 5 Synthetic Lab
+date: 2026-11-25
+logsource:
+  category: endpoint
+detection:
+  navigation:
+    event_type: blocked_navigation
+  follow_on:
+    event_type:
+      - download
+      - form_post
+  condition: navigation and follow_on
+falsepositives:
+  - Security scanners or sandbox browsers
+  - User-approved file downloads from legitimate services
+level: high
+tags:
+  - attack.execution
+  - attack.t1204.001

@@ -1,0 +1,99 @@
+{
+  "run_id": "ops-20261127T125436Z",
+  "scenarios": [
+    {
+      "event_type": "smtp_queue_backlog",
+      "evidence_state": "OBSERVED_LOCAL_ACTION",
+      "id": "01-smtp-queue-backlog",
+      "outcome": "detected"
+    },
+    {
+      "event_type": "smtp_queue_recovery",
+      "evidence_state": "OBSERVED_LOCAL_ACTION",
+      "id": "01-smtp-queue-backlog",
+      "outcome": "recovered"
+    },
+    {
+      "event_type": "oidc_service_degraded",
+      "evidence_state": "OBSERVED_LOCAL_ACTION",
+      "id": "02-identity-degradation",
+      "outcome": "detected"
+    },
+    {
+      "event_type": "oidc_service_recovered",
+      "evidence_state": "OBSERVED_LOCAL_ACTION",
+      "id": "02-identity-degradation",
+      "outcome": "healthy"
+    },
+    {
+      "event_type": "case004_containment",
+      "evidence_state": "OBSERVED_LOCAL_ACTION",
+      "id": "03-case004-compromise",
+      "outcome": "verified"
+    },
+    {
+      "event_type": "synthetic_route_failure",
+      "evidence_state": "SIMULATED",
+      "id": "04-dns-routing-failure",
+      "outcome": "detected"
+    },
+    {
+      "event_type": "route_recovery",
+      "evidence_state": "OBSERVED_LOCAL_ACTION",
+      "id": "04-dns-routing-failure",
+      "outcome": "reachable"
+    },
+    {
+      "event_type": "configuration_drift",
+      "evidence_state": "OBSERVED_LOCAL_ACTION",
+      "id": "05-application-config-drift",
+      "outcome": "detected"
+    },
+    {
+      "event_type": "configuration_rollback",
+      "evidence_state": "OBSERVED_LOCAL_ACTION",
+      "id": "05-application-config-drift",
+      "outcome": "verified"
+    },
+    {
+      "event_type": "certificate_expiry_warning",
+      "evidence_state": "SIMULATED",
+      "id": "06-certificate-expiry",
+      "outcome": "warning"
+    },
+    {
+      "event_type": "certificate_change_recorded",
+      "evidence_state": "SIMULATED",
+      "id": "06-certificate-expiry",
+      "outcome": "planned"
+    },
+    {
+      "event_type": "business_validation",
+      "evidence_state": "OBSERVED_LOCAL_ACTION",
+      "id": "07-benign-business-validation",
+      "outcome": "closed_benign"
+    },
+    {
+      "event_type": "response_failure",
+      "evidence_state": "OBSERVED_LOCAL_ACTION",
+      "id": "08-failed-response-retry",
+      "outcome": "failed_as_expected"
+    },
+    {
+      "event_type": "response_retry",
+      "evidence_state": "OBSERVED_LOCAL_ACTION",
+      "id": "08-failed-response-retry",
+      "outcome": "retry_succeeded"
+    }
+  ],
+  "unique_scenarios": [
+    "01-smtp-queue-backlog",
+    "02-identity-degradation",
+    "03-case004-compromise",
+    "04-dns-routing-failure",
+    "05-application-config-drift",
+    "06-certificate-expiry",
+    "07-benign-business-validation",
+    "08-failed-response-retry"
+  ]
+}

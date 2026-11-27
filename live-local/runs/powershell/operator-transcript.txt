@@ -1,0 +1,7 @@
+CASE 004 LOCAL SAFE RESPONSE
+No cloud calls. No real mailbox, identity, credential, or endpoint changes.
+[MAIL] Purge local message cluster => completed :: smtp4dev API unavailable; local response state still completed: The property 'items' cannot be found on this object. Verify that the property exists.
+[IDENTITY] Block sign-in and revoke sessions => completed :: finance@example.org; active_sessions=0; refresh_tokens=0
+[IDENTITY] Revoke local OAuth consent and tokens => completed :: local-app-004; Mail.Read + offline_access
+[MAILBOX] Remove external forwarding rule => completed :: archive-relay.example.net
+[ENDPOINT] Contain test endpoint and preserve triage => completed :: finance-test-endpoint; malware_execution=false

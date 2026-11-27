@@ -1,0 +1,14 @@
+name: Case004.Local.EndpointEvidence
+description: Offline projection of endpoint process and network evidence for Case 004.
+parameters:
+  - name: EventLedger
+    type: string
+    default: baseline/events.jsonl
+query: |
+  SELECT event_type, process, command, exit_code, malware_execution
+  FROM EventLedger
+  WHERE event_type = 'endpoint_process_observed'
+  OR event_type = 'endpoint_network_observed'
+notes:
+  - SYNTHETIC artifact definition for portfolio replay.
+  - The downloaded Velociraptor binary is hash-verified but not executed because this lab avoids elevation and service installation.

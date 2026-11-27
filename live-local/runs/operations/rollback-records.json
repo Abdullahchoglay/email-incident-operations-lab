@@ -1,0 +1,30 @@
+[
+  {
+    "owner": "Infrastructure administrator",
+    "rollback_id": "RB-OPS-004",
+    "scenario": "04-dns-routing-failure",
+    "status": "reachable",
+    "timestamp_utc": "2026-11-27T12:54:38Z"
+  },
+  {
+    "owner": "Application administrator",
+    "rollback_id": "RB-OPS-005",
+    "scenario": "05-application-config-drift",
+    "status": "verified",
+    "timestamp_utc": "2026-11-27T12:54:38Z"
+  },
+  {
+    "owner": "Infrastructure administrator",
+    "rollback_id": "RB-OPS-006",
+    "scenario": "06-certificate-expiry",
+    "status": "planned",
+    "timestamp_utc": "2026-11-27T12:54:38Z"
+  },
+  {
+    "owner": "Incident lead",
+    "rollback_id": "RB-OPS-008",
+    "scenario": "08-failed-response-retry",
+    "status": "failed_as_expected",
+    "timestamp_utc": "2026-11-27T12:54:41Z"
+  }
+]

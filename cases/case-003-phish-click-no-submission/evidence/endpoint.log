@@ -1,0 +1,4 @@
+SYNTHETIC ARTIFACT — CASE 003 — WINDOW 2026-11-20T09:00:00Z/2026-11-20T10:00:00Z
+2026-11-20T09:16:51Z host=ws-014.example.org user=analyst@example.org process=msedge.exe event=blocked_navigation url=hxxps://login.example[.]org/owa filter=credential-phish
+2026-11-20T09:16:52Z host=ws-014.example.org user=analyst@example.org process=msedge.exe event=download count=0
+2026-11-20T09:16:53Z host=ws-014.example.org user=analyst@example.org process=msedge.exe event=form_post count=0

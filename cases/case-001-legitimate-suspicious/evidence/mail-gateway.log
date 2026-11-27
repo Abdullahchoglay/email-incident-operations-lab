@@ -1,0 +1,3 @@
+SYNTHETIC ARTIFACT — CASE 001
+2026-11-18T08:41:57Z action=accept msgid=case001-1042@vendor.example.com recipient=analyst@example.org spf=pass dkim=pass dmarc=pass attachment_count=0 url_scan=complete verdict=clean
+2026-11-18T08:42:05Z action=deliver msgid=case001-1042@vendor.example.com mailbox=analyst@example.org folder=Inbox

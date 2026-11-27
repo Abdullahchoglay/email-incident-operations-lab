@@ -1,0 +1,50 @@
+[
+  {
+    "alert_id": "OPS-NOC-001",
+    "created_utc": "2026-11-27T12:54:36Z",
+    "owner": "NOC",
+    "scenario": "01-smtp-queue-backlog",
+    "severity": "P2",
+    "state": "detected"
+  },
+  {
+    "alert_id": "APP-IDP-001",
+    "created_utc": "2026-11-27T12:54:38Z",
+    "owner": "Application administrator",
+    "scenario": "02-identity-degradation",
+    "severity": "P1",
+    "state": "detected"
+  },
+  {
+    "alert_id": "SOC-CASE004",
+    "created_utc": "2026-11-27T12:54:38Z",
+    "owner": "Incident responder",
+    "scenario": "03-case004-compromise",
+    "severity": "P1",
+    "state": "verified"
+  },
+  {
+    "alert_id": "INFRA-NET-001",
+    "created_utc": "2026-11-27T12:54:38Z",
+    "owner": "Infrastructure administrator",
+    "scenario": "04-dns-routing-failure",
+    "severity": "P2",
+    "state": "detected"
+  },
+  {
+    "alert_id": "APP-CONFIG-001",
+    "created_utc": "2026-11-27T12:54:38Z",
+    "owner": "Application administrator",
+    "scenario": "05-application-config-drift",
+    "severity": "P2",
+    "state": "detected"
+  },
+  {
+    "alert_id": "INFRA-CERT-001",
+    "created_utc": "2026-11-27T12:54:38Z",
+    "owner": "Infrastructure administrator",
+    "scenario": "06-certificate-expiry",
+    "severity": "P2",
+    "state": "warning"
+  }
+]

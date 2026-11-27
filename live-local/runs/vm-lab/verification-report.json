@@ -1,0 +1,12 @@
+{
+  "assertions": [
+    "existing VM snapshots present",
+    "AD-LAB internal network observed",
+    "VM lifecycle start/stop observed",
+    "Wazuh NAT state restored",
+    "no guest login or host policy change"
+  ],
+  "failures": [],
+  "observed_utc": "2026-11-27T12:57:10Z",
+  "status": "PASS"
+}

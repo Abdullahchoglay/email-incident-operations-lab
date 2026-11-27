@@ -1,0 +1,53 @@
+{
+  "actions": [
+    {
+      "action": "Purge local message cluster",
+      "control": "MAIL",
+      "evidence": "{\"adapter\": \"smtp4dev-local-api\", \"http_status\": 200, \"local_messages_seen\": 0, \"status\": \"completed\"}",
+      "mode": "LOCAL_SAFE",
+      "responder": "PYTHON",
+      "result": "completed",
+      "timestamp_utc": "2026-11-25T16:23:05Z"
+    },
+    {
+      "action": "Block sign-in and revoke sessions",
+      "control": "IDENTITY",
+      "evidence": "finance@example.org; active_sessions=0; refresh_tokens=0",
+      "mode": "LOCAL_SAFE",
+      "responder": "PYTHON",
+      "result": "completed",
+      "timestamp_utc": "2026-11-25T16:23:05Z"
+    },
+    {
+      "action": "Revoke local OAuth consent and tokens",
+      "control": "IDENTITY",
+      "evidence": "local-app-004; Mail.Read + offline_access",
+      "mode": "LOCAL_SAFE",
+      "responder": "PYTHON",
+      "result": "completed",
+      "timestamp_utc": "2026-11-25T16:23:05Z"
+    },
+    {
+      "action": "Remove external forwarding rule",
+      "control": "MAILBOX",
+      "evidence": "archive-relay.example.net",
+      "mode": "LOCAL_SAFE",
+      "responder": "PYTHON",
+      "result": "completed",
+      "timestamp_utc": "2026-11-25T16:23:05Z"
+    },
+    {
+      "action": "Contain test endpoint and preserve triage",
+      "control": "ENDPOINT",
+      "evidence": "finance-test-endpoint; malware_execution=false",
+      "mode": "LOCAL_SAFE",
+      "responder": "PYTHON",
+      "result": "completed",
+      "timestamp_utc": "2026-11-25T16:23:05Z"
+    }
+  ],
+  "case_id": "004-live-local",
+  "mode": "LOCAL_SAFE",
+  "responder": "PYTHON",
+  "safety_note": "Loopback-only local state; no cloud or real account mutation."
+}

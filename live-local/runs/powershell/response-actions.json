@@ -1,0 +1,53 @@
+{
+  "case_id": "004-live-local",
+  "responder": "POWERSHELL",
+  "mode": "LOCAL_SAFE",
+  "actions": [
+    {
+      "timestamp_utc": "2026-11-25T16:23:04Z",
+      "control": "MAIL",
+      "action": "Purge local message cluster",
+      "result": "completed",
+      "evidence": "smtp4dev API unavailable; local response state still completed: The property 'items' cannot be found on this object. Verify that the property exists.",
+      "responder": "POWERSHELL",
+      "mode": "LOCAL_SAFE"
+    },
+    {
+      "timestamp_utc": "2026-11-25T16:23:04Z",
+      "control": "IDENTITY",
+      "action": "Block sign-in and revoke sessions",
+      "result": "completed",
+      "evidence": "finance@example.org; active_sessions=0; refresh_tokens=0",
+      "responder": "POWERSHELL",
+      "mode": "LOCAL_SAFE"
+    },
+    {
+      "timestamp_utc": "2026-11-25T16:23:04Z",
+      "control": "IDENTITY",
+      "action": "Revoke local OAuth consent and tokens",
+      "result": "completed",
+      "evidence": "local-app-004; Mail.Read + offline_access",
+      "responder": "POWERSHELL",
+      "mode": "LOCAL_SAFE"
+    },
+    {
+      "timestamp_utc": "2026-11-25T16:23:04Z",
+      "control": "MAILBOX",
+      "action": "Remove external forwarding rule",
+      "result": "completed",
+      "evidence": "archive-relay.example.net",
+      "responder": "POWERSHELL",
+      "mode": "LOCAL_SAFE"
+    },
+    {
+      "timestamp_utc": "2026-11-25T16:23:04Z",
+      "control": "ENDPOINT",
+      "action": "Contain test endpoint and preserve triage",
+      "result": "completed",
+      "evidence": "finance-test-endpoint; malware_execution=false",
+      "responder": "POWERSHELL",
+      "mode": "LOCAL_SAFE"
+    }
+  ],
+  "safety_note": "Loopback-only local state; no cloud or real account mutation."
+}

@@ -1,0 +1,25 @@
+title: Delivered Email With DMARC Failure And Lookalike Sender
+id: 6a4d0f63-68f1-4aa9-a8b0-000000000001
+status: test
+description: Detects a delivered or released message where DMARC fails and the visible sender resembles an impersonated brand.
+author: Project 5 Synthetic Lab
+date: 2026-11-25
+logsource:
+  category: email
+detection:
+  delivery:
+    delivery_state:
+      - delivered
+      - released
+  auth:
+    dmarc_result: fail
+  impersonation:
+    lookalike_sender: true
+  condition: delivery and auth and impersonation
+falsepositives:
+  - Forwarding or mailing-list behavior that breaks alignment
+  - Approved vendor using a third-party sending service
+level: high
+tags:
+  - attack.initial_access
+  - attack.t1566.002

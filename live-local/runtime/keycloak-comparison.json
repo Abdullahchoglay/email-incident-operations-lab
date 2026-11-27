@@ -1,0 +1,14 @@
+{
+  "classification": "OBSERVED_LOCAL_ACTION",
+  "server": "Keycloak 26.8.2",
+  "bind": "127.0.0.1:8080",
+  "realm": "case004",
+  "realm_create_status": 409,
+  "client_create_status": 409,
+  "fixture_user_create_status": 409,
+  "oidc_discovery_status": 200,
+  "realm_result": "ready",
+  "issuer": "http://127.0.0.1:8080/realms/case004",
+  "credentials": "No real credentials; fixture admin environment variables only",
+  "safety": "loopback-only; no external identity provider"
+}

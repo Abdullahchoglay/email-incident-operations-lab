@@ -1,0 +1,16 @@
+{
+  "observed_utc": "2026-11-27T12:54:35Z",
+  "tool": "Mailpit",
+  "smtp": "127.0.0.1:1026",
+  "ui": "127.0.0.1:8026",
+  "message_id": "<case004-live-20261125@partner.example.com>",
+  "messages_seen_before_purge": 1,
+  "purge_http_result": {
+    "http_status": 200,
+    "text": "ok"
+  },
+  "messages_remaining_after_purge": 0,
+  "purge_verified": true,
+  "classification": "OBSERVED_LOCAL_ACTION",
+  "safety": "loopback-only; reserved domains; no external relay"
+}
