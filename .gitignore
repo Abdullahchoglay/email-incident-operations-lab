@@ -1,5 +1,6 @@
 # Local analyst notes or exports
 *.eml
+!live-local/baseline/case004-message.eml
 *.msg
 *.pcap
 *.zip
@@ -13,3 +14,4 @@ __pycache__/
 live-local/runtime/*.db
 live-local/runtime/*.db-*
 live-local/runtime/control-plane.ready
+
