@@ -28,7 +28,7 @@
     "real_credentials": false,
     "real_inbox": false
   },
-  "screenshot_count": 48,
+  "screenshot_count": 47,
   "title": "Email Incident Operations Lab",
   "validation": {
     "markdown_links": "passed during release run",
@@ -39,3 +39,4 @@
     "vm_verifier": "PASS"
   }
 }
+
