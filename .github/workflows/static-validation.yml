@@ -1,0 +1,34 @@
+name: Static validation
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: windows-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate structure and safety markers
+        shell: pwsh
+        run: .\validate_lab.ps1
+
+      - name: Compile Python
+        run: python -m compileall -q live-local
+
+      - name: Verify operations evidence
+        run: python live-local\verify_operations.py
+
+      - name: Verify VM evidence boundary
+        run: python live-local\verify_vm_lab.py
+
