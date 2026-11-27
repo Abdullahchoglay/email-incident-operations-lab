@@ -87,5 +87,7 @@ project-5-phishing-triage-lab/
 
 Run `tools/validate_lab.ps1` for structure and inert-link checks. The executable verifiers are `live-local/verify_live.py`, `live-local/verify_operations.py`, and `live-local/verify_vm_lab.py`. This repository contains the sanitized handoff copy and remains private until you choose to make it public; no production service or external data source is required.
 
+For repository hygiene, see [`PUBLISH_CHECKLIST.md`](PUBLISH_CHECKLIST.md), [`CONTRIBUTING.md`](CONTRIBUTING.md), and [`SECURITY.md`](SECURITY.md). A GitHub Actions workflow runs the static validators, evidence checks, and VM-boundary verification on Windows runners without starting local services.
+
 See [`LINKEDIN_DRAFT.md`](LINKEDIN_DRAFT.md) for the portfolio summary and [`LICENSE`](LICENSE) for the MIT license.
 
