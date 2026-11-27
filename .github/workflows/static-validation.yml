@@ -21,7 +21,7 @@ jobs:
 
       - name: Validate structure and safety markers
         shell: pwsh
-        run: .\validate_lab.ps1
+        run: .\tools\validate_lab.ps1
 
       - name: Compile Python
         run: python -m compileall -q live-local
