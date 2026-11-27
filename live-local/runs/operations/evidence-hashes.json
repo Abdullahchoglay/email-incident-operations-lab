@@ -36,7 +36,7 @@
   },
   {
     "file": "operator-transcript.txt",
-    "sha256": "8985ee88bd125725cef090036554c49c4ccb0797b3af190d0ce4f5fbfd5f5ef5",
+    "sha256": "32369a9e02e2ce0139f5cb607679e6c852486a2c7a6ecd014db250f4bd932ce3",
     "size_bytes": 866
   },
   {
@@ -50,3 +50,4 @@
     "size_bytes": 2849
   }
 ]
+
