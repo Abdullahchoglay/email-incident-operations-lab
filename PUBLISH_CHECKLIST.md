@@ -12,7 +12,7 @@ Use this checklist before changing the GitHub repository from private to public.
 
 ## Reproducibility
 
-- [ ] Run `pwsh -NoProfile -File .\validate_lab.ps1`.
+- [ ] Run `pwsh -NoProfile -File .\tools\validate_lab.ps1`.
 - [ ] Run `python -m compileall -q live-local`.
 - [ ] Run `python live-local\verify_operations.py`.
 - [ ] Run `python live-local\verify_vm_lab.py`.
