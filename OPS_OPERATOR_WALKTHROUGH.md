@@ -1,4 +1,4 @@
-# Project 5 operator walkthrough
+# Email Incident Operations Lab operator walkthrough
 
 ## Start
 

@@ -1,6 +1,6 @@
 # Operations bridge artifacts
 
-These files define the service-ownership and operational vocabulary used by the executable Project 5 operations scenarios. They are intentionally small enough to inspect without a monitoring platform.
+These files define the service-ownership and operational vocabulary used by the executable Email Incident Operations scenarios. They are intentionally small enough to inspect without a monitoring platform.
 
 - `service-catalog.yml` — services, owners, health endpoints, and evidence boundaries.
 - `dependency-map.json` — the incident path from email intake to recovery.

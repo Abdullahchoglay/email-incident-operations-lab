@@ -31,8 +31,8 @@
   },
   {
     "file": "operator-transcript.txt",
-    "sha256": "bf778def004f45a8af41484b0dc2d3dedfa061ba9d6078e5574e656ced314c4a",
-    "size_bytes": 614
+    "sha256": "86c03187743412d7734a68165a0cf7bf54067722c83f4771478df44196df6203",
+    "size_bytes": 610
   },
   {
     "file": "running-state.json",

@@ -17,4 +17,3 @@ When changing evidence, update the associated hash manifest and verification rep
 ## Scope
 
 This is a portfolio lab, not a production incident-response platform. New integrations should be replayable offline and should not require a cloud trial, paid account, real inbox, or live suspicious destination.
-

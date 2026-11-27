@@ -1,4 +1,4 @@
-# Project 5 design: from reported email to operational recovery
+# Email Incident Operations Lab design: from reported email to operational recovery
 
 The operations layer is part of the original design of this lab, not a separate monitoring demo bolted onto a phishing exercise.
 
@@ -58,4 +58,4 @@ The phishing report supplies a realistic trigger and forces an evidence-based de
 
 ## Boundary to a future Project 6
 
-A separate Project 6 can expand the same operating model into a multi-service enterprise platform with web/API/database dependencies, deployment rollback, backup/restore, patching, SLOs, and broader network operations. Project 5 remains the incident bridge that proves how security and IT operations collaborate.
+A future extension can expand the same operating model into a multi-service enterprise platform with web/API/database dependencies, deployment rollback, backup/restore, patching, SLOs, and broader network operations. This lab remains the incident bridge that proves how security and IT operations collaborate.

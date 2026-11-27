@@ -31,4 +31,3 @@ jobs:
 
       - name: Verify VM evidence boundary
         run: python live-local\verify_vm_lab.py
-

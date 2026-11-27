@@ -1,4 +1,4 @@
-"""Hands-on local operations scenarios for Project 5.
+"""Hands-on local operations scenarios for the Email Incident Operations Lab.
 
 The runner performs safe loopback actions against the existing smtp4dev and
 control-plane fixtures, then records clearly labelled synthetic fault
@@ -117,7 +117,7 @@ def main() -> int:
         if old.is_file():
             old.unlink()
     events: list[dict[str, Any]] = []
-    transcript: list[str] = ["PROJECT 5 LOCAL OPERATIONS RUN", f"Started: {utc()}", "Safety: loopback-only; no cloud calls; no real accounts; no external DNS."]
+    transcript: list[str] = ["EMAIL INCIDENT OPERATIONS RUN", f"Started: {utc()}", "Safety: loopback-only; no cloud calls; no real accounts; no external DNS."]
 
     case004_snapshot = json.loads((ROOT / "runs" / "python" / "after-state.json").read_text(encoding="utf-8")) if (ROOT / "runs" / "python" / "after-state.json").exists() else {}
     for token in case004_snapshot.get("identity", {}).get("tokens", []):
@@ -178,7 +178,7 @@ def main() -> int:
 
     # 6. Certificate-expiry warning using synthetic certificate metadata.
     expires = datetime.now(timezone.utc) + timedelta(days=7)
-    cert = {"subject": "CN=mail-api.example.net", "issuer": "CN=Project5-Test-CA", "expires_utc": expires.replace(microsecond=0).isoformat().replace("+00:00", "Z"), "days_remaining": 7, "threshold_days": 30, "evidence_state": "SIMULATED"}
+    cert = {"subject": "CN=mail-api.example.net", "issuer": "CN=EmailOps-Test-CA", "expires_utc": expires.replace(microsecond=0).isoformat().replace("+00:00", "Z"), "days_remaining": 7, "threshold_days": 30, "evidence_state": "SIMULATED"}
     scenario_event(events, "06-certificate-expiry", "Infrastructure administrator", "certificate_expiry_warning", "warning", "SIMULATED", {"certificate": cert, "alert": "INFRA-CERT-001", "severity": "P2", "owner": "platform-infrastructure"})
     scenario_event(events, "06-certificate-expiry", "Infrastructure administrator", "certificate_change_recorded", "planned", "SIMULATED", {"change_id": "CHG-OPS-006", "rollback_id": "RB-OPS-006", "validation": "local metadata only; no certificate installed"})
     transcript.append("[INFRA] certificate metadata warning raised at 7 days; no certificate installed or changed")

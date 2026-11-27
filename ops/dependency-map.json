@@ -1,5 +1,5 @@
 {
-  "name": "project-5-email-to-operations",
+  "name": "email-incident-to-operations",
   "nodes": [
     {"id": "reported-email", "owner": "SOC", "evidence": "synthetic"},
     {"id": "smtp-intake", "owner": "NOC", "evidence": "observed_local"},

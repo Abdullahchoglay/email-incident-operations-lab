@@ -1,4 +1,4 @@
-PROJECT 5 LOCAL OPERATIONS RUN
+EMAIL INCIDENT OPERATIONS RUN
 Started: 2026-11-27T12:54:36Z
 Safety: loopback-only; no cloud calls; no real accounts; no external DNS.
 [NOC] sent 4 queue fixtures through smtp4dev

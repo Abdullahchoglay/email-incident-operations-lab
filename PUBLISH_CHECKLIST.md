@@ -25,4 +25,3 @@ Use this checklist before changing the GitHub repository from private to public.
 - [ ] Point reviewers to `EVIDENCE_INDEX.md`, `ROLE_SKILLS_MATRIX.md`, and `RELEASE_MANIFEST.json`.
 - [ ] Explain what is observed locally, what is simulated, and what the project does not prove.
 - [ ] Review the GitHub Actions result after the first public push.
-

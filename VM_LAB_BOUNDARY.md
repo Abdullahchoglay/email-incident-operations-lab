@@ -1,4 +1,4 @@
-# Project 5 — existing-VM hands-on layer
+# Email Incident Operations Lab — existing-VM hands-on layer
 
 The local executable lab now uses the existing VirtualBox environments on the Windows PC instead of downloading new operating systems:
 

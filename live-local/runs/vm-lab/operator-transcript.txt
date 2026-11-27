@@ -1,4 +1,4 @@
-PROJECT 5 EXISTING-VM HANDS-ON RUN
+EMAIL INCIDENT HANDS-ON VM RUN
 Started: 2026-11-27T12:55:10Z
 Safety: VirtualBox private/internal lab only; owner-assisted guest unlock; no password captured; no host firewall or external network changes.
 Disconnected Wazuh-Primary NAT adapter for the duration of the isolated run.

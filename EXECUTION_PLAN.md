@@ -1,4 +1,4 @@
-# Project 5 execution plan
+# Email Incident Operations Lab execution plan
 
 This project is designed as one investigation that moves through five deliberate stages. The stages explain why the repository contains email evidence, response code, operations records, and VM telemetry together.
 

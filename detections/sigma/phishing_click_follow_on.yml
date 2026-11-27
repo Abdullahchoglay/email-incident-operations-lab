@@ -2,7 +2,7 @@ title: Phishing Click Followed By Download Or Form Post
 id: 6a4d0f63-68f1-4aa9-a8b0-000000000002
 status: test
 description: Correlates a browser navigation to a message host with a download or form POST shortly afterward.
-author: Project 5 Synthetic Lab
+author: Email Incident Operations Lab
 date: 2026-11-25
 logsource:
   category: endpoint

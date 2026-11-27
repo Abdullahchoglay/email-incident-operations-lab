@@ -1,4 +1,4 @@
-# Project 5 — Phishing Email Triage and Incident Operations Lab
+# Email Incident Operations Lab
 
 An offline, portfolio-ready lab that starts with a reported email and ends with verified recovery across security, NOC, application, systems, and infrastructure roles.
 
@@ -66,7 +66,7 @@ The Wazuh VM's NAT cable is disconnected during the VM run and restored afterwar
 ## Repository map
 
 ```text
-project-5-phishing-triage-lab/
+email-incident-operations-lab/
 ├── README.md / EXECUTION_PLAN.md / EVIDENCE_INDEX.md / RELEASE_MANIFEST.json
 ├── CAPABILITY_CATALOG.md / ROLE_SKILLS_MATRIX.md / OPS_OPERATOR_WALKTHROUGH.md
 ├── cases/                         # four investigation cases and raw evidence
@@ -90,4 +90,3 @@ Run `tools/validate_lab.ps1` for structure and inert-link checks. The executable
 For repository hygiene, see [`PUBLISH_CHECKLIST.md`](PUBLISH_CHECKLIST.md), [`CONTRIBUTING.md`](CONTRIBUTING.md), and [`SECURITY.md`](SECURITY.md). A GitHub Actions workflow runs the static validators, evidence checks, and VM-boundary verification on Windows runners without starting local services.
 
 See [`LINKEDIN_DRAFT.md`](LINKEDIN_DRAFT.md) for the portfolio summary and [`LICENSE`](LICENSE) for the MIT license.
-

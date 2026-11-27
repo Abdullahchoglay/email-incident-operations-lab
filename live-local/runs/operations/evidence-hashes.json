@@ -31,13 +31,13 @@
   },
   {
     "file": "events.jsonl",
-    "sha256": "692a783e3388ab67fba3332a032c92d63351a64f23612af2d81d03e2b7501c7b",
+    "sha256": "7d992be01c1ddcec33e2df5fa4f1e1e3ec79104ef5dd90b6e4a0a48474561892",
     "size_bytes": 8366
   },
   {
     "file": "operator-transcript.txt",
-    "sha256": "32369a9e02e2ce0139f5cb607679e6c852486a2c7a6ecd014db250f4bd932ce3",
-    "size_bytes": 866
+    "sha256": "ae9e10eda2a95b7b172e86f4ef2deea405f8eada0a2314089b90211963c7a3a7",
+    "size_bytes": 863
   },
   {
     "file": "rollback-records.json",
@@ -50,4 +50,3 @@
     "size_bytes": 2849
   }
 ]
-

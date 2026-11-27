@@ -25,8 +25,8 @@ def main() -> int:
     vm = read_json(ROOT / "runs" / "vm-lab" / "verification-report.json", {"status": "not_run"})
     screenshots = len(list(PROJECT.glob("**/*.png"))) - len(list((PROJECT / "github-ready").glob("**/*.png"))) if (PROJECT / "github-ready").exists() else len(list(PROJECT.glob("**/*.png")))
     manifest = {
-        "project_id": "project-5-phishing-triage-incident-operations-lab",
-        "title": "Project 5 — Phishing Email Triage and Incident Operations Lab",
+        "project_id": "email-incident-operations-lab",
+        "title": "Email Incident Operations Lab",
         "design": "single staged investigation from reported email to verified recovery",
         "generated_utc": utc(),
         "execution_stages": ["triage", "local-control-plane", "operations-bridge", "isolated-vm-boundary", "assurance-and-handoff"],

@@ -2,7 +2,7 @@ title: New OAuth Consent After Reported Phishing Message
 id: 6a4d0f63-68f1-4aa9-a8b0-000000000003
 status: test
 description: Flags a new OAuth consent or token issuance for a user after a reported phishing message.
-author: Project 5 Synthetic Lab
+author: Email Incident Operations Lab
 date: 2026-11-25
 logsource:
   category: identity

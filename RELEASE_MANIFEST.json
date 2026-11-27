@@ -16,7 +16,7 @@
   ],
   "generated_utc": "2026-11-27T14:01:25Z",
   "operations_scenario_count": 8,
-  "project_id": "project-5-phishing-triage-incident-operations-lab",
+  "project_id": "email-incident-operations-lab",
   "safety": {
     "external_mail": false,
     "guest_configuration_changed": false,
@@ -29,7 +29,7 @@
     "real_inbox": false
   },
   "screenshot_count": 48,
-  "title": "Project 5 \u2014 Phishing Email Triage and Incident Operations Lab",
+  "title": "Email Incident Operations Lab",
   "validation": {
     "markdown_links": "passed during release run",
     "operations_verifier": "PASS",

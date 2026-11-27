@@ -12,4 +12,3 @@ This project intentionally contains fictional emails, reserved example domains, 
 ## Reporting a problem
 
 If you find a secret, personal data, an external endpoint, or an unsafe command, do not reproduce it. Remove local copies, stop any related process, and report the file and line in a private channel to the repository owner. Keep the repository private while the issue is investigated.
-

@@ -73,7 +73,7 @@ def main() -> int:
             path.unlink()
     commands: list[dict[str, Any]] = []
     events: list[dict[str, Any]] = []
-    transcript = ["PROJECT 5 EXISTING-VM HANDS-ON RUN", f"Started: {utc()}", "Safety: VirtualBox private/internal lab only; no guest login; no host firewall or external network changes."]
+    transcript = ["EMAIL INCIDENT HANDS-ON VM RUN", f"Started: {utc()}", "Safety: VirtualBox private/internal lab only; no guest login; no host firewall or external network changes."]
 
     if not VBOX.exists():
         result = {"status": "SKIPPED", "reason": "VBoxManage not found", "observed_utc": utc(), "safety": "No VM action attempted."}

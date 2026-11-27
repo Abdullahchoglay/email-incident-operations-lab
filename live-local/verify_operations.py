@@ -1,4 +1,4 @@
-"""Independent verifier for the Project 5 operations evidence pack."""
+"""Independent verifier for the Email Incident Operations evidence pack."""
 from __future__ import annotations
 
 import hashlib
@@ -80,7 +80,7 @@ def main() -> int:
         print("OPERATIONS VERIFICATION FAIL")
         print("\n".join(f"- {item}" for item in failures))
         return 1
-    print("PROJECT 5 OPERATIONS VERIFICATION PASS")
+    print("EMAIL INCIDENT OPERATIONS VERIFICATION PASS")
     print("Assertions: eight scenarios, local evidence, recovery paths, hashes, and safety scan")
     return 0
 
